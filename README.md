@@ -18,7 +18,7 @@ version, so any result can be reproduced by re-fetching the same `(id, version)`
 ## Corpus selection
 
 A script enters the corpus only if it is published **open source**, is written in
-**Pine v4, v5 or v6** (PyneComp converts v4 and v5 to v6 before compiling), and its
+**any Pine Script version, v1 to v6** (PyneComp converts v1 to v5 to v6 before compiling), and its
 header does **not** explicitly forbid reuse (e.g. "all rights reserved", "do not
 copy/redistribute"). The detected license is recorded in the manifest.
 

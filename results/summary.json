@@ -6,7 +6,7 @@
     {
       "symbol": "BINANCE:BTCUSDT",
       "timeframe": "30",
-      "scripts": 972
+      "scripts": 982
     },
     {
       "symbol": "BINANCE:BTCUSDT",
@@ -118,10 +118,10 @@
   },
   "fidelity": {
     "scripts": {
-      "exact": 883,
+      "exact": 891,
       "libm": 3,
-      "band": 15,
-      "compared": 901
+      "band": 14,
+      "compared": 908
     },
     "band_scripts": [
       {
@@ -131,10 +131,6 @@
       {
         "name": "TSI CCI Hull with profit$$$",
         "max_rel": 2.806e-12
-      },
-      {
-        "name": "Reaction Path [BullByte]",
-        "max_rel": 9.019e-13
       },
       {
         "name": "TSI CCI Hull",
@@ -170,7 +166,7 @@
       },
       {
         "name": "Volume Suite - By Leviathan (CVD, Volume Delta, Relative Volume)",
-        "max_rel": 2.095e-16
+        "max_rel": 2.353e-16
       },
       {
         "name": "Volume Delta [hapharmonic]",
@@ -185,41 +181,41 @@
         "max_rel": 1.258e-16
       }
     ],
-    "bars_compared": 133484013,
-    "bars_exact": 133182631,
-    "bars_exact_rate": 0.9977421865493361,
+    "bars_compared": 134807019,
+    "bars_exact": 134559637,
+    "bars_exact_rate": 0.9981649175107121,
     "max_rel": 6.273e-12,
     "ulp_limit": 64
   },
   "counts": {
-    "total": 1020,
-    "indicators": 512,
-    "strategies": 508,
-    "compiled": 1020,
+    "total": 1030,
+    "indicators": 517,
+    "strategies": 513,
+    "compiled": 1030,
     "compile_fail": 0,
-    "tv_ok": 1012,
-    "pyne_ok": 1020,
-    "trade_divergence": 5
+    "tv_ok": 1022,
+    "pyne_ok": 1030,
+    "trade_divergence": 6
   },
   "compile_rate": 1.0,
   "run_rate": 1.0,
   "indicators": {
-    "n_with_plots_compared": 483,
+    "n_with_plots_compared": 488,
     "plot_match_pct": {
       "median": 1.0,
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 483,
+      "n": 488,
       "p25": 1.0,
       "p75": 1.0
     },
     "nrmse_range_med": {
       "median": 0.0,
-      "mean": 1.6775638099465812e-15,
+      "mean": 1.6598285919133195e-15,
       "min": 0.0,
       "max": 7.848e-13,
-      "n": 468,
+      "n": 473,
       "p25": 0.0,
       "p75": 0.0
     },
@@ -228,44 +224,44 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 468,
+      "n": 473,
       "p25": 1.0,
       "p75": 1.0
     },
-    "fully_matching_scripts": 483,
+    "fully_matching_scripts": 488,
     "match_pct_histogram": {
-      "1.0": 483,
+      "1.0": 488,
       "0.99-1.0": 0,
       "0.9-0.99": 0,
       "<0.9": 0
     }
   },
   "strategies": {
-    "n": 508,
+    "n": 513,
     "entry_match_pct": {
       "median": 1.0,
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 477,
+      "n": 480,
       "p25": 1.0,
       "p75": 1.0
     },
     "exit_match_pct": {
       "median": 1.0,
-      "mean": 1.0,
-      "min": 1.0,
+      "mean": 0.9999992520833333,
+      "min": 0.999641,
       "max": 1.0,
-      "n": 477,
+      "n": 480,
       "p25": 1.0,
       "p75": 1.0
     },
     "trade_match_pct": {
       "median": 1.0,
-      "mean": 1.0,
-      "min": 1.0,
+      "mean": 0.9999992520833333,
+      "min": 0.999641,
       "max": 1.0,
-      "n": 477,
+      "n": 480,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -274,21 +270,21 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 477,
+      "n": 480,
       "p25": 1.0,
       "p75": 1.0
     },
     "net_profit_match_rate": 1.0,
     "net_profit_rel_err": {
       "median": 0.0,
-      "mean": 2.5719205932914048e-05,
+      "mean": 2.88438775625e-05,
       "min": 0.0,
       "max": 0.01041,
-      "n": 477,
+      "n": 480,
       "p25": 0.0,
       "p75": 0.0
     },
-    "trade_count_exact_match": 481,
+    "trade_count_exact_match": 484,
     "sub_tick_excluded": {
       "scripts": 0,
       "trades": 0
