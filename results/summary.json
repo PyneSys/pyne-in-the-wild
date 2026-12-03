@@ -118,10 +118,10 @@
   },
   "fidelity": {
     "scripts": {
-      "exact": 905,
-      "libm": 1,
-      "band": 8,
-      "compared": 914
+      "exact": 906,
+      "libm": 0,
+      "band": 7,
+      "compared": 913
     },
     "band_scripts": [
       {
@@ -149,17 +149,13 @@
         "max_rel": 1.286e-13
       },
       {
-        "name": "CC First Red / Green Day",
-        "max_rel": 2.722e-15
-      },
-      {
         "name": "Global (World) Monetary Supply M2 (measured in USD)",
         "max_rel": 2.146e-16
       }
     ],
-    "bars_compared": 140534428,
-    "bars_exact": 140275027,
-    "bars_exact_rate": 0.9981541818350732,
+    "bars_compared": 140725403,
+    "bars_exact": 140462007,
+    "bars_exact_rate": 0.9981282981296561,
     "max_rel": 6.273e-12,
     "ulp_limit": 64
   },
@@ -176,22 +172,22 @@
   "compile_rate": 1.0,
   "run_rate": 1.0,
   "indicators": {
-    "n_with_plots_compared": 488,
+    "n_with_plots_compared": 487,
     "plot_match_pct": {
       "median": 1.0,
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 488,
+      "n": 487,
       "p25": 1.0,
       "p75": 1.0
     },
     "nrmse_range_med": {
       "median": 0.0,
-      "mean": 1.6594867230443975e-15,
+      "mean": 1.457097838983051e-15,
       "min": 0.0,
-      "max": 7.848e-13,
-      "n": 473,
+      "max": 6.877e-13,
+      "n": 472,
       "p25": 0.0,
       "p75": 0.0
     },
@@ -200,13 +196,13 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 473,
+      "n": 472,
       "p25": 1.0,
       "p75": 1.0
     },
-    "fully_matching_scripts": 488,
+    "fully_matching_scripts": 487,
     "match_pct_histogram": {
-      "1.0": 488,
+      "1.0": 487,
       "0.99-1.0": 0,
       "0.9-0.99": 0,
       "<0.9": 0
@@ -253,9 +249,9 @@
     "net_profit_match_rate": 1.0,
     "net_profit_rel_err": {
       "median": 0.0,
-      "mean": 2.5242924341563787e-05,
+      "mean": 0.0,
       "min": 0.0,
-      "max": 0.01041,
+      "max": 0.0,
       "n": 486,
       "p25": 0.0,
       "p75": 0.0
