@@ -13,9 +13,9 @@ window.WILD_DATA = {
   },
   "fidelity": {
     "scripts": {
-      "exact": 892,
-      "libm": 3,
-      "band": 13,
+      "exact": 900,
+      "libm": 1,
+      "band": 7,
       "compared": 908
     },
     "band_scripts": [
@@ -46,35 +46,11 @@ window.WILD_DATA = {
       {
         "name": "Global (World) Monetary Supply M2 (measured in USD)",
         "max_rel": 5.93e-16
-      },
-      {
-        "name": "Volume SuperTrend AI (Expo)",
-        "max_rel": 4.502e-16
-      },
-      {
-        "name": "Buy/Sell Volume Totals for Period",
-        "max_rel": 3.056e-16
-      },
-      {
-        "name": "Volume Suite - By Leviathan (CVD, Volume Delta, Relative Volume)",
-        "max_rel": 2.353e-16
-      },
-      {
-        "name": "Volume Delta [hapharmonic]",
-        "max_rel": 2.056e-16
-      },
-      {
-        "name": "Buying Selling Volume",
-        "max_rel": 1.834e-16
-      },
-      {
-        "name": "Realtime Volume Bars w Market Buy/Sell/Neutral split & Mkt Delta",
-        "max_rel": 1.258e-16
       }
     ],
-    "bars_compared": 138371497,
-    "bars_exact": 138122016,
-    "bars_exact_rate": 0.9981970203010813,
+    "bars_compared": 138413922,
+    "bars_exact": 138164460,
+    "bars_exact_rate": 0.9981977101985449,
     "max_rel": 6.273e-12,
     "ulp_limit": 64
   },
@@ -101,7 +77,7 @@ window.WILD_DATA = {
     "trades_compared": 402292,
     "sub_tick_excluded_trades": 0,
     "sub_tick_excluded_scripts": 0,
-    "bars_run": 30657112,
+    "bars_run": 30663166,
     "verified": 972,
     "divergent": 0,
     "repaint": 28,
@@ -143,7 +119,7 @@ window.WILD_DATA = {
       "verified": 14,
       "divergent": 0,
       "held_out": 1,
-      "exact": 13
+      "exact": 14
     },
     {
       "version": 2,
@@ -176,7 +152,7 @@ window.WILD_DATA = {
       "verified": 307,
       "divergent": 0,
       "held_out": 21,
-      "exact": 277
+      "exact": 279
     },
     {
       "version": 5,
@@ -187,7 +163,7 @@ window.WILD_DATA = {
       "verified": 343,
       "divergent": 0,
       "held_out": 22,
-      "exact": 313
+      "exact": 315
     },
     {
       "version": 6,
@@ -198,7 +174,7 @@ window.WILD_DATA = {
       "verified": 297,
       "divergent": 0,
       "held_out": 11,
-      "exact": 282
+      "exact": 285
     }
   ],
   "scripts": [
@@ -1345,7 +1321,7 @@ window.WILD_DATA = {
       "bars": 33635,
       "run_sec": 1.707,
       "ms_per_bar": 0.0507,
-      "compared_at": "2026-12-02",
+      "compared_at": "2026-12-03",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "30",
@@ -1358,14 +1334,14 @@ window.WILD_DATA = {
         "match_pct": 1.0,
         "worst_col": "",
         "pearson_min": 1.0,
-        "bars_numeric": 100477,
+        "bars_numeric": 100474,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.99998,
-        "max_abs": 4.441e-16,
-        "max_rel": 2.047e-16
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "libm",
+      "fidelity": "exact",
       "transcendentals": [
         "log"
       ]
@@ -7779,30 +7755,30 @@ window.WILD_DATA = {
       "sha256": "539c15a9ef3c5161e71e8996f768f7570e0f4506b4c77ceba720b7f09124d347",
       "status": "ok",
       "level": "verified",
-      "bars": 27615,
-      "run_sec": 2.673,
-      "ms_per_bar": 0.0968,
-      "compared_at": "2026-09-27",
+      "bars": 33669,
+      "run_sec": 3.514,
+      "ms_per_bar": 0.1044,
+      "compared_at": "2026-12-03",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "30",
         "from": "2025-01-01T00:00:00+00:00",
-        "to": "2026-07-30T07:00:00+00:00",
-        "bars": 27615
+        "to": "2026-12-03T10:00:00+00:00",
+        "bars": 33669
       },
       "plot": {
         "cols": 12,
         "match_pct": 1.0,
         "worst_col": "",
         "pearson_min": 1.0,
-        "bars_numeric": 193718,
+        "bars_numeric": 236210,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.999969,
-        "max_abs": 2.91e-11,
-        "max_rel": 4.502e-16
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "band"
+      "fidelity": "exact"
     },
     {
       "id": "PUB;CQjdzRW8vtzalYZvJtuGj9xSkSTOfEZh",
@@ -9171,7 +9147,7 @@ window.WILD_DATA = {
       "bars": 33636,
       "run_sec": 3.378,
       "ms_per_bar": 0.1104,
-      "compared_at": "2026-12-02",
+      "compared_at": "2026-12-03",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "30",
@@ -9193,14 +9169,14 @@ window.WILD_DATA = {
         "match_pct": 1.0,
         "worst_col": "",
         "pearson_min": 1.0,
-        "bars_numeric": 33617,
+        "bars_numeric": 33616,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.99997,
-        "max_abs": 1.11e-16,
-        "max_rel": 2.353e-16
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "band"
+      "fidelity": "exact"
     },
     {
       "id": "PUB;0d094652c4594b468c1bf12f7a053ad0",
@@ -14022,7 +13998,7 @@ window.WILD_DATA = {
       "bars": 29033,
       "run_sec": 1.221,
       "ms_per_bar": 0.042,
-      "compared_at": "2026-09-27",
+      "compared_at": "2026-12-03",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "30",
@@ -14035,14 +14011,14 @@ window.WILD_DATA = {
         "match_pct": 1.0,
         "worst_col": "",
         "pearson_min": 1.0,
-        "bars_numeric": 145146,
+        "bars_numeric": 145141,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.999979,
-        "max_abs": 1.421e-14,
-        "max_rel": 1.834e-16
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "band"
+      "fidelity": "exact"
     },
     {
       "id": "PUB;6e15799a24584b1297810538d85bbfdf",
@@ -15458,14 +15434,14 @@ window.WILD_DATA = {
         "match_pct": 1.0,
         "worst_col": "",
         "pearson_min": 1.0,
-        "bars_numeric": 679698,
+        "bars_numeric": 679674,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.999999,
-        "max_abs": 4.547e-13,
-        "max_rel": 1.71e-16
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "libm",
+      "fidelity": "exact",
       "transcendentals": [
         "ta.alma (Gaussian weights via exp)"
       ]
@@ -18734,7 +18710,7 @@ window.WILD_DATA = {
       "bars": 29880,
       "run_sec": 3.577,
       "ms_per_bar": 0.1197,
-      "compared_at": "2026-09-27",
+      "compared_at": "2026-12-03",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "30",
@@ -18747,14 +18723,14 @@ window.WILD_DATA = {
         "match_pct": 1.0,
         "worst_col": "",
         "pearson_min": 1.0,
-        "bars_numeric": 716940,
+        "bars_numeric": 716916,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.999996,
-        "max_abs": 2.842e-14,
-        "max_rel": 2.056e-16
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "band"
+      "fidelity": "exact"
     },
     {
       "id": "PUB;cGzBAaw7MT9KopfGrxE76IzhRi5WHvhO",
@@ -18813,7 +18789,7 @@ window.WILD_DATA = {
       "bars": 29880,
       "run_sec": 1.042,
       "ms_per_bar": 0.0349,
-      "compared_at": "2026-09-27",
+      "compared_at": "2026-12-03",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "30",
@@ -18826,14 +18802,14 @@ window.WILD_DATA = {
         "match_pct": 1.0,
         "worst_col": "",
         "pearson_min": 1.0,
-        "bars_numeric": 149400,
+        "bars_numeric": 149395,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.999993,
-        "max_abs": 2.842e-14,
-        "max_rel": 1.258e-16
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "band"
+      "fidelity": "exact"
     },
     {
       "id": "PUB;b029271914134675b36598712b002cb3",
@@ -19444,7 +19420,7 @@ window.WILD_DATA = {
       "bars": 30224,
       "run_sec": 1.102,
       "ms_per_bar": 0.0365,
-      "compared_at": "2026-09-27",
+      "compared_at": "2026-12-03",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "30",
@@ -19457,14 +19433,14 @@ window.WILD_DATA = {
         "match_pct": 1.0,
         "worst_col": "",
         "pearson_min": 1.0,
-        "bars_numeric": 151120,
+        "bars_numeric": 151115,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.999987,
-        "max_abs": 1.137e-13,
-        "max_rel": 3.056e-16
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "band"
+      "fidelity": "exact"
     },
     {
       "id": "PUB;b6adfc9446664a658e4119b86caa6ce2",

@@ -118,9 +118,9 @@
   },
   "fidelity": {
     "scripts": {
-      "exact": 892,
-      "libm": 3,
-      "band": 13,
+      "exact": 900,
+      "libm": 1,
+      "band": 7,
       "compared": 908
     },
     "band_scripts": [
@@ -151,35 +151,11 @@
       {
         "name": "Global (World) Monetary Supply M2 (measured in USD)",
         "max_rel": 5.93e-16
-      },
-      {
-        "name": "Volume SuperTrend AI (Expo)",
-        "max_rel": 4.502e-16
-      },
-      {
-        "name": "Buy/Sell Volume Totals for Period",
-        "max_rel": 3.056e-16
-      },
-      {
-        "name": "Volume Suite - By Leviathan (CVD, Volume Delta, Relative Volume)",
-        "max_rel": 2.353e-16
-      },
-      {
-        "name": "Volume Delta [hapharmonic]",
-        "max_rel": 2.056e-16
-      },
-      {
-        "name": "Buying Selling Volume",
-        "max_rel": 1.834e-16
-      },
-      {
-        "name": "Realtime Volume Bars w Market Buy/Sell/Neutral split & Mkt Delta",
-        "max_rel": 1.258e-16
       }
     ],
-    "bars_compared": 138371497,
-    "bars_exact": 138122016,
-    "bars_exact_rate": 0.9981970203010813,
+    "bars_compared": 138413922,
+    "bars_exact": 138164460,
+    "bars_exact_rate": 0.9981977101985449,
     "max_rel": 6.273e-12,
     "ulp_limit": 64
   },
@@ -208,7 +184,7 @@
     },
     "nrmse_range_med": {
       "median": 0.0,
-      "mean": 1.659825488319239e-15,
+      "mean": 1.6598246088794929e-15,
       "min": 0.0,
       "max": 7.848e-13,
       "n": 473,
