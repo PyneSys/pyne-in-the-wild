@@ -11,12 +11,12 @@
     {
       "symbol": "BINANCE:BTCUSDT",
       "timeframe": "240",
-      "scripts": 11
+      "scripts": 16
     },
     {
       "symbol": "BINANCE:BTCUSDT",
       "timeframe": "D",
-      "scripts": 10
+      "scripts": 11
     },
     {
       "symbol": "CAPITALCOM:EURUSD",
@@ -118,10 +118,10 @@
   },
   "fidelity": {
     "scripts": {
-      "exact": 900,
+      "exact": 905,
       "libm": 1,
-      "band": 7,
-      "compared": 908
+      "band": 8,
+      "compared": 914
     },
     "band_scripts": [
       {
@@ -145,28 +145,32 @@
         "max_rel": 4.181e-13
       },
       {
+        "name": "TSI HMA CCI",
+        "max_rel": 1.286e-13
+      },
+      {
         "name": "CC First Red / Green Day",
         "max_rel": 2.722e-15
       },
       {
         "name": "Global (World) Monetary Supply M2 (measured in USD)",
-        "max_rel": 5.93e-16
+        "max_rel": 2.146e-16
       }
     ],
-    "bars_compared": 138413922,
-    "bars_exact": 138164460,
-    "bars_exact_rate": 0.9981977101985449,
+    "bars_compared": 140534428,
+    "bars_exact": 140275027,
+    "bars_exact_rate": 0.9981541818350732,
     "max_rel": 6.273e-12,
     "ulp_limit": 64
   },
   "counts": {
-    "total": 1029,
+    "total": 1035,
     "indicators": 517,
-    "strategies": 512,
-    "compiled": 1029,
+    "strategies": 518,
+    "compiled": 1035,
     "compile_fail": 0,
-    "tv_ok": 1021,
-    "pyne_ok": 1029,
+    "tv_ok": 1027,
+    "pyne_ok": 1035,
     "trade_divergence": 5
   },
   "compile_rate": 1.0,
@@ -184,7 +188,7 @@
     },
     "nrmse_range_med": {
       "median": 0.0,
-      "mean": 1.6598246088794929e-15,
+      "mean": 1.6594867230443975e-15,
       "min": 0.0,
       "max": 7.848e-13,
       "n": 473,
@@ -209,13 +213,13 @@
     }
   },
   "strategies": {
-    "n": 512,
+    "n": 518,
     "entry_match_pct": {
       "median": 1.0,
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 480,
+      "n": 486,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -224,7 +228,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 480,
+      "n": 486,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -233,7 +237,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 480,
+      "n": 486,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -242,21 +246,21 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 480,
+      "n": 486,
       "p25": 1.0,
       "p75": 1.0
     },
     "net_profit_match_rate": 1.0,
     "net_profit_rel_err": {
       "median": 0.0,
-      "mean": 2.5558460895833334e-05,
+      "mean": 2.5242924341563787e-05,
       "min": 0.0,
       "max": 0.01041,
-      "n": 480,
+      "n": 486,
       "p25": 0.0,
       "p75": 0.0
     },
-    "trade_count_exact_match": 484,
+    "trade_count_exact_match": 490,
     "sub_tick_excluded": {
       "scripts": 0,
       "trades": 0
