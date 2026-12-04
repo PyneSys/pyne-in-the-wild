@@ -43,6 +43,7 @@
   <url><loc>https://wild.pynesys.io/scripts/page-41</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/page-42</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/page-43</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/page-44</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/squeeze-momentum-indicator-lazybear-nqQ1DT5a</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/macd-custom-indicator-multiple-time-frame-all-available-opti-OQx7vju0</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/supertrend-r6dAP7yi</loc><lastmod>2026-12-03</lastmod></url>
@@ -135,12 +136,15 @@
   <url><loc>https://wild.pynesys.io/scripts/buy-sell-strategy-depends-on-ao-stoch-rsi-atr-by-serdaryilma-RpYoQCVJ</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/ripster-ema-clouds-7LPOiiMN</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/tv-community-algo-rGeVujek</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/auto-fib-e9AvttKQ</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/three-moving-averages-adventtrading-reIK2us9</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/fibonacci-levels-1xScWVth</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/volumatic-variable-index-dynamic-average-bigbeluga-llhVjhA5</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/range-filter-buy-and-sell-5min-guikroth-version-J8GzFGfD</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/mavilimw-IAssyObN</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/zig-zag-channels-luxalgo-a2PJSO1p</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/trend-targets-algoalpha-OXsSm5NV</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/cm-ema-trend-bars-o35E9sKr</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/volume-profile-luxalgo-5MggSfGG</loc><lastmod>2026-09-27</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/ut-bot-whJATyGU</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/trend-type-indicator-by-bobrivera990-zsDLpeBT</loc><lastmod>2026-12-03</lastmod></url>
@@ -156,8 +160,10 @@
   <url><loc>https://wild.pynesys.io/scripts/stochastic-ott-BK45kYNB</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/linear-regression-candles-hMaQO1FX</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/auto-pitchfork-fib-retracement-and-zig-zag-by-dgt-FnxXRrPG</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/pivot-point-FnYLrT54</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/support-and-resistance-mtf-flux-charts-3WgfGErN</loc><lastmod>2026-10-02</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/momentum-based-zigzag-incl-qqe-non-repainting-gY4ilk5N</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/transient-zones-v1-1-NBcEvyej</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/zero-lag-ma-trend-levels-chartprime-pP2FhzAX</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/divergence-indicator-any-oscillator-sxZRzQzQ</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/market-sentiment-technicals-luxalgo-fyQWNw7E</loc><lastmod>2026-12-03</lastmod></url>
@@ -617,9 +623,11 @@
   <url><loc>https://wild.pynesys.io/scripts/atr-trailing-stop-strategy-by-ceyhun-cj3MJWNz</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/rsi-vwap-indicator-d0FZtMLp</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/macd-strategy-with-trailing-atr-stop-2jDHQAJc</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/atr-god-strategy-by-tradesmart-pineconnector-compatible-Je04kGO0</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/moving-regression-band-breakout-strategy-Tls8Y2hc</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/3x-supertrend-strategy-mel0ntek-v1-FUnOi1Nx</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/dynamic-swing-anchored-vwap-strat-zeiierman-pineindicators-gjFSGRCo</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/camarillastrategy-v1-h4-and-l4-breakout-exits-added-tBJNISwj</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/super-z-strategy-thanks-to-rafael-zioni-NIGCEUME</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/bitcoin-scalping-strategy-sampled-with-pmarp-madrid-ma-ribbo-T4rBZCvC</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/double-ai-super-trend-trading-strategy-presenttrading-hLZPT7it</loc><lastmod>2026-12-03</lastmod></url>
@@ -629,11 +637,14 @@
   <url><loc>https://wild.pynesys.io/scripts/rsi-and-atr-trend-reversal-sl-tp-hZLgJ29l</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/frama-supertrend-strategy-y81orwSC</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/trend-surfers-premium-breakout-alerts-w91kwvnX</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/ann-2-signals-G37UDeXt</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/nadaraya-watson-envelope-strategy-non-repainting-log-scale-HrZicISx</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/freedx-grid-backtest-4J80gPhd</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/moving-average-consecutive-up-down-strategy-by-chartart-7KXy9NNJ</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/rsi-adaptive-t3-sar-strategy-primeautomation-bldXp6gY</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/ds-entry-exit-trade-v01-strategy-RO4rB2HF</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/intelle-city-world-cycle-ath-atl-logarithmic-strategy-824WmIi7</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/gold-silver-30m-only-strategy-buy-sell-signals-lx4O1PPu</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/trailing-take-profit-trailing-stop-loss-V7IfK3mr</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/rsi-trend-crypto-Ru7qOVtp</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/coppock-curve-multi-filter-markittick-Ua5pRxsd</loc><lastmod>2026-12-03</lastmod></url>
