@@ -118,25 +118,21 @@
   },
   "fidelity": {
     "scripts": {
-      "exact": 961,
+      "exact": 962,
       "libm": 1,
-      "band": 2,
+      "band": 1,
       "compared": 964
     },
     "band_scripts": [
-      {
-        "name": "Acrypto - Weighted Strategy",
-        "max_rel": 4.181e-13
-      },
       {
         "name": "Global (World) Monetary Supply M2 (measured in USD)",
         "max_rel": 2.146e-16
       }
     ],
     "bars_compared": 148283599,
-    "bars_exact": 148220553,
-    "bars_exact_rate": 0.9995748282316779,
-    "max_rel": 4.181e-13,
+    "bars_exact": 148275995,
+    "bars_exact_rate": 0.999948719885063,
+    "max_rel": 3.735e-16,
     "ulp_limit": 64
   },
   "counts": {

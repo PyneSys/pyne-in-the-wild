@@ -13,25 +13,21 @@ window.WILD_DATA = {
   },
   "fidelity": {
     "scripts": {
-      "exact": 961,
+      "exact": 962,
       "libm": 1,
-      "band": 2,
+      "band": 1,
       "compared": 964
     },
     "band_scripts": [
-      {
-        "name": "Acrypto - Weighted Strategy",
-        "max_rel": 4.181e-13
-      },
       {
         "name": "Global (World) Monetary Supply M2 (measured in USD)",
         "max_rel": 2.146e-16
       }
     ],
     "bars_compared": 148283599,
-    "bars_exact": 148220553,
-    "bars_exact_rate": 0.9995748282316779,
-    "max_rel": 4.181e-13,
+    "bars_exact": 148275995,
+    "bars_exact_rate": 0.999948719885063,
+    "max_rel": 3.735e-16,
     "ulp_limit": 64
   },
   "totals": {
@@ -143,7 +139,7 @@ window.WILD_DATA = {
       "verified": 347,
       "divergent": 0,
       "held_out": 22,
-      "exact": 319
+      "exact": 320
     },
     {
       "version": 6,
@@ -23051,9 +23047,9 @@ window.WILD_DATA = {
       "status": "ok",
       "level": "verified",
       "bars": 33678,
-      "run_sec": 5.287,
-      "ms_per_bar": 0.1862,
-      "compared_at": "2026-12-03",
+      "run_sec": 10.502,
+      "ms_per_bar": 0.3119,
+      "compared_at": "2026-12-04",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "30",
@@ -23069,11 +23065,11 @@ window.WILD_DATA = {
         "bars_numeric": 838084,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.933847,
-        "max_abs": 1.992e-10,
-        "max_rel": 4.181e-13
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "band",
+      "fidelity": "exact",
       "trades": {
         "tv": 666,
         "pc": 666,
