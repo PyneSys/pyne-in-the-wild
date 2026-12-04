@@ -62,7 +62,8 @@
     `${D.totals.tv_fidelity_verified}/${D.totals.tv_comparable} comparable outputs verified`;
   $('#snapshot-exact-note').textContent =
     D.totals.tv_fidelity_verified === D.totals.tv_comparable
-      ? 'All remaining values matched within published tolerance'
+      && D.fidelity.bars_exact < D.fidelity.bars_compared
+      ?'All remaining values matched within published tolerance'
       : `${fmt(D.fidelity.bars_exact)} / ${fmt(D.fidelity.bars_compared)} plotted values`;
 
   $('#report-provenance').innerHTML =
