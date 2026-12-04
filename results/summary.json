@@ -118,8 +118,8 @@
   },
   "fidelity": {
     "scripts": {
-      "exact": 962,
-      "libm": 1,
+      "exact": 963,
+      "libm": 0,
       "band": 1,
       "compared": 964
     },
@@ -130,9 +130,9 @@
       }
     ],
     "bars_compared": 148283599,
-    "bars_exact": 148275995,
-    "bars_exact_rate": 0.999948719885063,
-    "max_rel": 3.735e-16,
+    "bars_exact": 148283507,
+    "bars_exact_rate": 0.9999993795672575,
+    "max_rel": 2.146e-16,
     "ulp_limit": 64
   },
   "counts": {
