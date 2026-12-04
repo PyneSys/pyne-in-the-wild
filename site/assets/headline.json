@@ -24,11 +24,11 @@
   "strategy_trades": "420,443",
   "bars_compared": "148,283,599",
   "bars_compared_millions": "148",
-  "bars_exact_pct": "99.885",
-  "bars_rest_pct": "0.115",
-  "scripts_bit_exact": "957",
+  "bars_exact_pct": "99.957",
+  "bars_rest_pct": "0.043",
+  "scripts_bit_exact": "961",
   "scripts_fidelity_compared": "964",
-  "max_rel": "2.8 × 10⁻¹²",
-  "max_rel_sig_figures": "11",
+  "max_rel": "4.2 × 10⁻¹³",
+  "max_rel_sig_figures": "12",
   "rel_tol": "1e-9"
 }

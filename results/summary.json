@@ -118,31 +118,15 @@
   },
   "fidelity": {
     "scripts": {
-      "exact": 957,
+      "exact": 961,
       "libm": 1,
-      "band": 6,
+      "band": 2,
       "compared": 964
     },
     "band_scripts": [
       {
-        "name": "TSI CCI Hull with profit$$$",
-        "max_rel": 2.806e-12
-      },
-      {
-        "name": "TSI CCI Hull",
-        "max_rel": 7.432e-13
-      },
-      {
-        "name": "HULLTSIBOT",
-        "max_rel": 4.806e-13
-      },
-      {
         "name": "Acrypto - Weighted Strategy",
         "max_rel": 4.181e-13
-      },
-      {
-        "name": "TSI HMA CCI",
-        "max_rel": 1.286e-13
       },
       {
         "name": "Global (World) Monetary Supply M2 (measured in USD)",
@@ -150,9 +134,9 @@
       }
     ],
     "bars_compared": 148283599,
-    "bars_exact": 148113942,
-    "bars_exact_rate": 0.9988558613282646,
-    "max_rel": 2.806e-12,
+    "bars_exact": 148220553,
+    "bars_exact_rate": 0.9995748282316779,
+    "max_rel": 4.181e-13,
     "ulp_limit": 64
   },
   "counts": {

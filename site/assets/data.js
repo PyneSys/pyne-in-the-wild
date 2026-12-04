@@ -13,31 +13,15 @@ window.WILD_DATA = {
   },
   "fidelity": {
     "scripts": {
-      "exact": 957,
+      "exact": 961,
       "libm": 1,
-      "band": 6,
+      "band": 2,
       "compared": 964
     },
     "band_scripts": [
       {
-        "name": "TSI CCI Hull with profit$$$",
-        "max_rel": 2.806e-12
-      },
-      {
-        "name": "TSI CCI Hull",
-        "max_rel": 7.432e-13
-      },
-      {
-        "name": "HULLTSIBOT",
-        "max_rel": 4.806e-13
-      },
-      {
         "name": "Acrypto - Weighted Strategy",
         "max_rel": 4.181e-13
-      },
-      {
-        "name": "TSI HMA CCI",
-        "max_rel": 1.286e-13
       },
       {
         "name": "Global (World) Monetary Supply M2 (measured in USD)",
@@ -45,9 +29,9 @@ window.WILD_DATA = {
       }
     ],
     "bars_compared": 148283599,
-    "bars_exact": 148113942,
-    "bars_exact_rate": 0.9988558613282646,
-    "max_rel": 2.806e-12,
+    "bars_exact": 148220553,
+    "bars_exact_rate": 0.9995748282316779,
+    "max_rel": 4.181e-13,
     "ulp_limit": 64
   },
   "totals": {
@@ -148,7 +132,7 @@ window.WILD_DATA = {
       "verified": 311,
       "divergent": 0,
       "held_out": 21,
-      "exact": 282
+      "exact": 286
     },
     {
       "version": 5,
@@ -24706,7 +24690,7 @@ window.WILD_DATA = {
       "bars": 28535,
       "run_sec": 2.775,
       "ms_per_bar": 0.0972,
-      "compared_at": "2026-12-03",
+      "compared_at": "2026-12-04",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "30",
@@ -24722,11 +24706,11 @@ window.WILD_DATA = {
         "bars_numeric": 284658,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.814683,
-        "max_abs": 2.328e-10,
-        "max_rel": 4.806e-13
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "band",
+      "fidelity": "exact",
       "trades": {
         "tv": 1504,
         "pc": 1504,
@@ -27746,7 +27730,7 @@ window.WILD_DATA = {
       "bars": 33676,
       "run_sec": 2.951,
       "ms_per_bar": 0.1024,
-      "compared_at": "2026-12-03",
+      "compared_at": "2026-12-04",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "30",
@@ -27762,11 +27746,11 @@ window.WILD_DATA = {
         "bars_numeric": 148266,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.857985,
-        "max_abs": 5.684e-14,
-        "max_rel": 2.806e-12
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "band",
+      "fidelity": "exact",
       "trades": {
         "tv": 1139,
         "pc": 1139,
@@ -40717,7 +40701,7 @@ window.WILD_DATA = {
       "bars": 33646,
       "run_sec": 2.484,
       "ms_per_bar": 0.0831,
-      "compared_at": "2026-12-03",
+      "compared_at": "2026-12-04",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "30",
@@ -40733,11 +40717,11 @@ window.WILD_DATA = {
         "bars_numeric": 148261,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.853205,
-        "max_abs": 5.684e-14,
-        "max_rel": 7.432e-13
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "band",
+      "fidelity": "exact",
       "trades": {
         "tv": 400,
         "pc": 400,
@@ -41923,7 +41907,7 @@ window.WILD_DATA = {
       "bars": 20354,
       "run_sec": 2.297,
       "ms_per_bar": 0.1129,
-      "compared_at": "2026-12-03",
+      "compared_at": "2026-12-04",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "240",
@@ -41939,11 +41923,11 @@ window.WILD_DATA = {
         "bars_numeric": 121936,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
-        "exact_pct": 0.909469,
-        "max_abs": 2.274e-13,
-        "max_rel": 1.286e-13
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
       },
-      "fidelity": "band",
+      "fidelity": "exact",
       "trades": {
         "tv": 3848,
         "pc": 3848,
