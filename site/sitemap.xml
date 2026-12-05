@@ -367,6 +367,8 @@
   <url><loc>https://wild.pynesys.io/scripts/adaptive-trend-flow-quantalgo-1ttpw8M3</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/rsi-multi-length-luxalgo-1O935I6Y</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/swingarm-atr-trend-indicator-Dxc0Pi3n</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/price-divergence-detector-v3-revised-by-justunclel-YJdzOueI</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/ucs-top-bottom-candle-wkUMNJQm</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/n-bar-reversal-detector-luxalgo-efR5fu0R</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/machine-learning-knn-based-strategy-GpcT4M6T</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/signal-forge-luxalgo-HtOSLjaj</loc><lastmod>2026-12-03</lastmod></url>
@@ -377,7 +379,10 @@
   <url><loc>https://wild.pynesys.io/scripts/zigzag-trend-divergence-detector-vnzbp63L</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/liquidity-sweep-filter-algoalpha-rDS0kick</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/donchian-trend-ribbon-PxLqmP8o</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/ema-ribbon-krypt-T0Pdlvtu</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/stochastic-rsi-double-strategy-by-chartart-IGJPEi7L</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/market-cipher-a-free-version-1-1-cAw5GEAB</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/bollinger-bands-fibonacci-ratios-bCy9urOG</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/rs-zigzag-multiple-methods-forecast-patterns-labels-3W5o68jP</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/stochastic-momentum-index-smi-HLbqdCku</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/trend-lines-luxalgo-vE8YNVgM</loc><lastmod>2026-12-03</lastmod></url>
@@ -969,10 +974,15 @@
   <url><loc>https://wild.pynesys.io/scripts/heikin-kaufman-non-repaint-KPDPfaQK</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/3commas-bot-dca-backtester-signals-free-Txo3OEBa</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/optimized-heikin-ashi-strategy-with-buy-sell-options-f4SEwIH3</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/crypto-squeeze-strategy-I3YaZmDO</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/vegas-supertrend-enhanced-strategy-presenttrading-ec57c7xL</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/macd-ema-long-strategy-o97VVZNr</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/ichimoku-kinko-hyo-hull-ma-x-macd-jSXWoUXz</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/ksr-strategy-N2c1PkLs</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/5-ema-strategy-EaZHR7q6</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/reversal-trading-bot-strategy-bullbyte-cXVnf1WH</loc><lastmod>2026-10-09</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/smart-money-index-smi-backtest-YyNeevML</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/quantcat-intraday-strategy-15m-68EaMFyt</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/strategy-template-v2-nSgePqla</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/boom-hunter-hull-suite-volatility-oscillator-strategy-McuqT8px</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/momentum-trade-planner-ema9-rsi-ob-fvg-1154RM4A</loc><lastmod>2026-12-03</lastmod></url>
