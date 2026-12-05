@@ -44878,15 +44878,24 @@ window.WILD_DATA = {
       "status": "trade_divergence",
       "level": "repaint",
       "bars": 33783,
-      "run_sec": 4.611,
-      "ms_per_bar": 0.1365,
+      "run_sec": 4.546,
+      "ms_per_bar": 0.1346,
       "compared_at": "2026-12-05",
       "data": {
         "symbol": "BINANCE:BTCUSDT",
         "timeframe": "30",
         "from": "2025-01-01T00:00:00+00:00",
         "to": "2026-12-05T19:00:00+00:00",
-        "bars": 33783
+        "bars": 33783,
+        "security": [
+          {
+            "symbol": "BINANCE:BTCUSDT",
+            "timeframe": "375",
+            "from": "2025-01-01T00:00:00+00:00",
+            "to": "2026-12-05T12:30:00+00:00",
+            "bars": 2815
+          }
+        ]
       },
       "plot": {
         "cols": 5,
@@ -44906,18 +44915,18 @@ window.WILD_DATA = {
         "channel": "trades",
         "lookahead_plot_match_pct": 1.0,
         "lookahead_plot_exact_pct": 1.0,
-        "lookahead_trade_match_pct": 0.747899,
-        "lookahead_net_profit_match": "0"
+        "lookahead_trade_match_pct": 1.0,
+        "lookahead_net_profit_match": "1"
       },
       "trades": {
         "tv": 1173,
-        "pc": 2769,
-        "trade_match_pct": 0.036101,
-        "entry_match_pct": 0.396934,
-        "exit_match_pct": 0.397272,
-        "extra_entries": 2304,
+        "pc": 2709,
+        "trade_match_pct": 0.049815,
+        "entry_match_pct": 0.454855,
+        "exit_match_pct": 0.455243,
+        "extra_entries": 2176,
         "tv_net_profit": 1406936.75,
-        "pc_net_profit": 47778.761719,
+        "pc_net_profit": 65332.730469,
         "net_profit_match": false
       }
     },
