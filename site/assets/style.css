@@ -460,7 +460,7 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.86em; }
 
 .donut-wrap {
   display: grid;
-  grid-template-columns: minmax(130px, 0.9fr) minmax(170px, 1.1fr);
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   gap: 1.25rem;
 }
@@ -512,10 +512,10 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.86em; }
 }
 .donut-legend li {
   display: grid;
-  grid-template-columns: 11px minmax(1.5rem, max-content) minmax(0, 1fr);
+  grid-template-columns: 11px 4ch minmax(0, 1fr);
   align-items: center;
-  column-gap: 0.5rem;
-  margin-bottom: 0.4rem;
+  column-gap: 0.75rem;
+  margin-bottom: 0.65rem;
 }
 .donut-legend li:last-child { margin-bottom: 0; }
 .legend-swatch {
@@ -1755,14 +1755,6 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
   .nav-links a:not(.sign-in-button) { display: none; }
   .nav-links a { margin-left: 1rem; }
   .ladder-grid { grid-template-columns: 1fr; }
-  .donut-wrap {
-    grid-template-columns: 1fr;
-    justify-items: center;
-  }
-  .donut-legend {
-    width: min(100%, 260px);
-    justify-self: center;
-  }
   .hero { background-position: 58% center; }
   .hero-inner { padding: 7.9rem 1rem 5.7rem; }
   .hero-eyebrow {
