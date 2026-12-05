@@ -68,6 +68,7 @@
   --medium: #E0E0E0;
   --text: #333333;
   --text-light: #757575;
+  --text-muted: #555555;
   --radius: 15px;
   --radius-sm: 4px;
   --shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
@@ -757,7 +758,7 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.86em; }
 }
 
 .method-point h4 { margin: 0 0 0.25rem; font-size: 1.02rem; }
-.method-point p { margin: 0; font-size: 0.92rem; color: var(--text-light); }
+.method-point p { margin: 0; font-size: 0.98rem; line-height: 1.6; color: var(--text-muted); }
 .method-point h4,
 .method-point p {
   transition: color 0.2s ease, transform 0.2s ease;
@@ -773,15 +774,15 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.86em; }
   transform: scale(1.08);
 }
 .method-point:hover h4 { color: var(--primary-dark); }
-.method-point:hover p { color: #555; }
+.method-point:hover p { color: var(--text); }
 
 .method-try {
   max-width: 760px;
   margin: 2.4rem auto 0;
   padding-top: 1.2rem;
   border-top: 1px solid rgba(76, 175, 80, 0.2);
-  color: var(--text-light);
-  font-size: 0.98rem;
+  color: var(--text-muted);
+  font-size: 1rem;
   text-align: center;
 }
 .method-try a {
@@ -1357,14 +1358,15 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
   border-top: 1px solid rgba(100, 116, 139, 0.2);
 }
 .method-ladder h4 {
-  margin: 0 0 0.6rem;
-  font-size: 1rem;
+  margin: 0 0 0.7rem;
+  font-size: 1.2rem;
 }
 .method-ladder p {
-  margin: 0 0 0.9rem;
-  font-size: 0.87rem;
-  line-height: 1.65;
-  color: var(--text-light);
+  max-width: 70ch;
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
 }
 .ladder-list {
   list-style: none;
@@ -1378,10 +1380,11 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
   grid-template-columns: 7.5rem 1fr;
   gap: 0.8rem;
   align-items: start;
-  font-size: 0.87rem;
-  line-height: 1.65;
-  color: var(--text-light);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
 }
+.ladder-list li > span:last-child { max-width: 70ch; }
 .ladder-list .fid-badge {
   justify-self: start;
   cursor: default;
@@ -1393,13 +1396,13 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
 /* The band tier as a distribution: the worst few scripts, then the near-exact tail
    collapsed into one row. Monospace and left-aligned so the exponents line up and
    the cliff after the first row reads at a glance. */
-.band-title { margin: 1.5rem 0 0.5rem; font-size: 1rem; }
+.band-title { margin: 1.6rem 0 0.6rem; font-size: 1.2rem; }
 .band-table {
   width: 100%;
   border-collapse: collapse;
   margin: 0.5rem 0 0.3rem;
   font-family: var(--font-mono);
-  font-size: 0.69rem;
+  font-size: 0.82rem;
   line-height: 1.5;
 }
 .band-table th,
@@ -1410,7 +1413,7 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
   white-space: nowrap;
 }
 .band-table thead th {
-  color: var(--text-light);
+  color: var(--text-muted);
   font-weight: 600;
   font-size: 0.72rem;
   letter-spacing: 0.02em;
@@ -1419,7 +1422,7 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
 .band-table .bt-name {
   width: 99%;
   white-space: normal;
-  color: var(--text-light);
+  color: var(--text-muted);
 }
 .band-table .bt-rel,
 .band-table .bt-sig { font-variant-numeric: tabular-nums; color: var(--text); }
