@@ -55,11 +55,17 @@
     <h1>Pyne in the Wild</h1>
     <p class="hero-deck">Real TradingView Pine scripts, run as Python.</p>
     <ol class="hero-flow" aria-label="Verification flow">
-      <li>Pine Script</li>
-      <li>PyneComp</li>
-      <li>PyneCore (Python)</li>
-      <li>TradingView reference</li>
+      <li><button type="button" aria-pressed="true" aria-describedby="flow-description-0">Pine Script</button></li>
+      <li><button type="button" aria-pressed="false" aria-describedby="flow-description-1">PyneComp</button></li>
+      <li><button type="button" aria-pressed="false" aria-describedby="flow-description-2">PyneCore (Python)</button></li>
+      <li><button type="button" aria-pressed="false" aria-describedby="flow-description-3">TradingView reference</button></li>
     </ol>
+    <div class="hero-flow-descriptions">
+      <p id="flow-description-0">Published open-source Pine scripts from TradingView form the test corpus.</p>
+      <p id="flow-description-1" hidden>PyneComp converts each Pine script into Python.</p>
+      <p id="flow-description-2" hidden>PyneCore runs the converted script on the same market data as the original.</p>
+      <p id="flow-description-3" hidden>Plots and strategy trades are compared against the original script’s TradingView output.</p>
+    </div>
   </div>
 </section>
 
@@ -405,5 +411,6 @@
 <script src="assets/data.js"></script>
 <script src="assets/render.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/hero-flow.js"></script>
 </body>
 </html>
