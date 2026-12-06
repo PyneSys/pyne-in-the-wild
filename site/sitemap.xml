@@ -50,6 +50,7 @@
   <url><loc>https://wild.pynesys.io/scripts/page-48</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/page-49</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/page-50</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/page-51</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/squeeze-momentum-indicator-lazybear-nqQ1DT5a</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/macd-custom-indicator-multiple-time-frame-all-available-opti-OQx7vju0</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/supertrend-r6dAP7yi</loc><lastmod>2026-12-03</lastmod></url>
@@ -477,14 +478,19 @@
   <url><loc>https://wild.pynesys.io/scripts/vwap-volume-profile-bigbeluga-4v1ExKvr</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/stop-loss-and-take-profit-in-example-IHVPG6TS</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/open-interest-stochastic-money-flow-index-L55eyyDh</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/engulfing-candle-indicator-YrudGA12</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/buying-selling-volume-f32HlgbI</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/supertrend-channels-luxalgo-ECSfVssE</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/ict-sessions-killzones-PMWhL0t7</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/renko-moving-average-rmi-alert-r3-by-justunclel-y39A6vqh</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/mix1-ema-cross-trend-channel-gu5-YflOVb17</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/range-filter-dw-lut7sBgG</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/support-resistance-classification-vr-luxalgo-hQc9VrGn</loc><lastmod>2026-10-02</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/rolling-candle-profile-with-buy-sell-signals-zeiierman-u1L7iXmp</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/normalized-quantitative-qualitative-estimation-nqqe-CfCuUCeE</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/twin-range-filter-visualized-bCCLOhFE</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/luxy-big-beautiful-dynamic-orb-AZUUpYlW</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/tops-bottoms-9W51KkxT</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/redk-trader-pressure-index-tpx-v1-0-v8sBugsW</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/ichimoku-kinko-hyo-HG385dBY</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/intraday-volume-swings-dFY6oRQi</loc><lastmod>2026-12-03</lastmod></url>
@@ -1125,10 +1131,12 @@
   <url><loc>https://wild.pynesys.io/scripts/strong-contrarian-zones-projectsyndicate-I6gfgjP6</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/on-balance-volume-oscillator-strategy-quantnomad-VQjItUaK</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/tick-strategy-for-spy-options-5NpphIlt</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/camarilla-strategy-breakouts-of-h4-and-l4-11Of2i0P</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/ajay-r5-41-mBhnRO3S</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/ssl-wave-trend-strategy-J0urw1QI</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/moving-stop-loss-mechanism-alerts-to-mt4-mt5-GRTIMXzJ</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/planb-quant-investing-101-v2-Tz02ikOo</loc><lastmod>2026-09-29</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/fx-sniper-t3-cci-strategy-backtest-tfkYcvBX</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/ccu-mfi-rsi-stoch-rsi-pVHd5BHO</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/bollinger-stop-strategy-jCFatPh6</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/price-action-bollinger-strategy-ExBZnqPc</loc><lastmod>2026-10-09</lastmod></url>
@@ -1136,8 +1144,11 @@
   <url><loc>https://wild.pynesys.io/scripts/volatility-adaptive-filtered-trend-schizoquant-cQcESVhS</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/investments-swing-trading-strategy-for-different-assets-OePmdMFg</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/robot-whitebox-multima-p2y7o8RN</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/elliott-strategy-6Ry6W4hu</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/profit-maximizer-pmax-strategy-long-short-v6Ws9H9j</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/multicross-v4-20-7S2pDMA5</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/heikin-ashi-price-action-crypto-long-strategy-FEJvYRkw</loc><lastmod>2026-10-02</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/moving-average-strategy-of-biznesfilosof-GFqaQvbX</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/supertrend-cloud-strategy-sO5mkXTE</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/blackcat-l2-reversal-labels-strategy-FH1VyeNT</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/pt-premarket-breakout-strategy-0LJUxO7T</loc><lastmod>2026-12-03</lastmod></url>
