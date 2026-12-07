@@ -14,97 +14,97 @@ window.WILD_DATA = {
   },
   "fidelity": {
     "scripts": {
-      "exact": 1179,
+      "exact": 1188,
       "libm": 0,
       "band": 0,
-      "compared": 1179
+      "compared": 1188
     },
     "band_scripts": [],
-    "bars_compared": 185077580,
-    "bars_exact": 185077580,
+    "bars_compared": 186188201,
+    "bars_exact": 186188201,
     "bars_exact_rate": 1.0,
     "max_rel": 0.0,
     "ulp_limit": 64
   },
   "totals": {
-    "total": 1354,
-    "indicators": 676,
-    "strategies": 678,
-    "compiled": 1354,
+    "total": 1364,
+    "indicators": 681,
+    "strategies": 683,
+    "compiled": 1364,
     "compile_fail": 0,
-    "tv_ok": 1346,
-    "pyne_ok": 1354,
+    "tv_ok": 1356,
+    "pyne_ok": 1364,
     "trade_divergence": 11,
     "compile_rate": 1.0,
     "run_rate": 1.0,
     "run_success_rate": 1.0,
-    "measurable_scripts": 1324,
-    "tv_comparable": 1811,
-    "tv_fidelity_verified": 1811,
+    "measurable_scripts": 1334,
+    "tv_comparable": 1825,
+    "tv_fidelity_verified": 1825,
     "tv_fidelity_rate": 1.0,
-    "plot_outputs": 1182,
-    "trade_outputs": 629,
+    "plot_outputs": 1191,
+    "trade_outputs": 634,
     "average_match_rate": 1.0,
-    "average_match_count": 1811,
-    "trades_compared": 613356,
+    "average_match_count": 1825,
+    "trades_compared": 617651,
     "sub_tick_excluded_trades": 0,
     "sub_tick_excluded_scripts": 0,
-    "bars_run": 41571611,
-    "verified": 1273,
+    "bars_run": 41910417,
+    "verified": 1282,
     "divergent": 0,
-    "repaint": 50,
+    "repaint": 51,
     "data_limited": 1,
     "runs": 30,
     "failed": 0
   },
   "indicators": {
-    "total": 676,
-    "compared": 639,
-    "plot_verified": 639,
-    "plot_exact": 639,
+    "total": 681,
+    "compared": 643,
+    "plot_verified": 643,
+    "plot_exact": 643,
     "plot_match_median": 1.0,
     "plot_match_mean": 1.0,
     "plot_match_min": 1.0,
     "pearson_min": 1.0
   },
   "strategies": {
-    "n": 678,
-    "compared": 629,
-    "trade_timing_verified": 629,
-    "verified": 634,
+    "n": 683,
+    "compared": 634,
+    "trade_timing_verified": 634,
+    "verified": 639,
     "verified_no_trades": 5,
-    "trades_compared": 564069,
+    "trades_compared": 568364,
     "entry_match_median": 1.0,
     "entry_match_mean": 1.0,
     "exit_match_median": 1.0,
     "exit_match_mean": 1.0,
-    "trade_count_exact_match": 629,
+    "trade_count_exact_match": 634,
     "net_profit_match_rate": 1.0
   },
   "pine_versions": [
     {
       "version": 1,
-      "scripts": 123,
-      "indicators": 113,
+      "scripts": 124,
+      "indicators": 114,
       "strategies": 10,
-      "ran": 123,
+      "ran": 124,
       "verified": 113,
       "divergent": 0,
-      "held_out": 10,
+      "held_out": 11,
       "plotted": 112,
       "exact": 112
     },
     {
       "version": 2,
-      "scripts": 75,
+      "scripts": 76,
       "indicators": 9,
-      "strategies": 66,
-      "ran": 75,
-      "verified": 65,
+      "strategies": 67,
+      "ran": 76,
+      "verified": 66,
       "divergent": 0,
       "held_out": 10,
-      "plotted": 46,
-      "exact": 46
+      "plotted": 47,
+      "exact": 47
     },
     {
       "version": 3,
@@ -120,39 +120,39 @@ window.WILD_DATA = {
     },
     {
       "version": 4,
-      "scripts": 353,
+      "scripts": 354,
       "indicators": 122,
-      "strategies": 231,
-      "ran": 353,
-      "verified": 332,
+      "strategies": 232,
+      "ran": 354,
+      "verified": 333,
       "divergent": 0,
       "held_out": 21,
-      "plotted": 304,
-      "exact": 304
+      "plotted": 305,
+      "exact": 305
     },
     {
       "version": 5,
-      "scripts": 400,
-      "indicators": 179,
-      "strategies": 221,
-      "ran": 400,
-      "verified": 375,
+      "scripts": 405,
+      "indicators": 181,
+      "strategies": 224,
+      "ran": 405,
+      "verified": 380,
       "divergent": 0,
       "held_out": 25,
-      "plotted": 350,
-      "exact": 350
+      "plotted": 355,
+      "exact": 355
     },
     {
       "version": 6,
-      "scripts": 334,
-      "indicators": 224,
+      "scripts": 336,
+      "indicators": 226,
       "strategies": 110,
-      "ran": 334,
-      "verified": 322,
+      "ran": 336,
+      "verified": 324,
       "divergent": 0,
       "held_out": 12,
-      "plotted": 312,
-      "exact": 312
+      "plotted": 314,
+      "exact": 314
     }
   ],
   "scripts": [
@@ -25998,6 +25998,120 @@ window.WILD_DATA = {
       }
     },
     {
+      "id": "PUB;1fuaCxCyGJmYzOcEcML57IvElmM66Fsf",
+      "kind": "indicator",
+      "name": "RSI Swing Signal",
+      "author": "ZenAndTheArtOfTrading",
+      "license": "MPL-2.0",
+      "version": "11",
+      "pine_version": 6,
+      "likes": 5116,
+      "tv_url": "https://www.tradingview.com/script/FL8PP1Dg/",
+      "sha256": "a30ae40c2a61b98ed09a8d732d36009a5a8c49de4ddb88f802cae6df433911b1",
+      "status": "ok",
+      "level": "verified",
+      "bars": 33881,
+      "run_sec": 2.346,
+      "ms_per_bar": 0.0692,
+      "compared_at": "2026-12-07",
+      "data": {
+        "symbol": "BINANCE:BTCUSDT",
+        "timeframe": "30",
+        "from": "2025-01-01T00:00:00+00:00",
+        "to": "2026-12-07T20:00:00+00:00",
+        "bars": 33881
+      },
+      "plot": {
+        "cols": 1,
+        "match_pct": 1.0,
+        "worst_col": "",
+        "pearson_min": 1.0,
+        "bars_numeric": 33873,
+        "num_match_pct": 1.0,
+        "na_struct_mismatch": 0,
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "fidelity": "exact"
+    },
+    {
+      "id": "PUB;2cf9ee83b42d497cae3afda564d6c31b",
+      "kind": "indicator",
+      "name": "Scalping EMA ADX RSI with Buy/Sell Alerts",
+      "author": "serkany88",
+      "license": "none",
+      "version": "3",
+      "pine_version": 5,
+      "likes": 5112,
+      "tv_url": "https://www.tradingview.com/script/PBZoZxX0/",
+      "sha256": "56a88a6d5021a2e345137f44e4f85cbdbb53d9d87046ec668423c969168b32cb",
+      "status": "ok",
+      "level": "verified",
+      "bars": 33881,
+      "run_sec": 2.401,
+      "ms_per_bar": 0.0709,
+      "compared_at": "2026-12-07",
+      "data": {
+        "symbol": "BINANCE:BTCUSDT",
+        "timeframe": "30",
+        "from": "2025-01-01T00:00:00+00:00",
+        "to": "2026-12-07T20:00:00+00:00",
+        "bars": 33881
+      },
+      "plot": {
+        "cols": 4,
+        "match_pct": 1.0,
+        "worst_col": "",
+        "pearson_min": 1.0,
+        "bars_numeric": 135471,
+        "num_match_pct": 1.0,
+        "na_struct_mismatch": 0,
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "fidelity": "exact"
+    },
+    {
+      "id": "PUB;168d358cfa80495584913c1764a6f560",
+      "kind": "indicator",
+      "name": "TUE ADX/MACD Confluence V1.0",
+      "author": "TradersUltimateEdge",
+      "license": "MPL-2.0",
+      "version": "1",
+      "pine_version": 5,
+      "likes": 5110,
+      "tv_url": "https://www.tradingview.com/script/A37vsAuW/",
+      "sha256": "05bc06cf772229f0679e54dc23a5bac6d88ce5528d9653bc09c5ffeab549c3f5",
+      "status": "ok",
+      "level": "verified",
+      "bars": 33881,
+      "run_sec": 2.236,
+      "ms_per_bar": 0.066,
+      "compared_at": "2026-12-07",
+      "data": {
+        "symbol": "BINANCE:BTCUSDT",
+        "timeframe": "30",
+        "from": "2025-01-01T00:00:00+00:00",
+        "to": "2026-12-07T20:00:00+00:00",
+        "bars": 33881
+      },
+      "plot": {
+        "cols": 6,
+        "match_pct": 1.0,
+        "worst_col": "",
+        "pearson_min": 1.0,
+        "bars_numeric": 203280,
+        "num_match_pct": 1.0,
+        "na_struct_mismatch": 0,
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "fidelity": "exact"
+    },
+    {
       "id": "PUB;4868bd5a04e04407a5e906478fbb319e",
       "kind": "indicator",
       "name": "RS Rating",
@@ -26105,6 +26219,113 @@ window.WILD_DATA = {
       },
       "fidelity": "exact",
       "lookahead_checked": true
+    },
+    {
+      "id": "PUB;48",
+      "kind": "indicator",
+      "name": "Code Plots - High, Low, Open, Close—Daily, Weekly, & Monthly!!!",
+      "author": "ChrisMoody",
+      "license": "none",
+      "version": "-1",
+      "pine_version": 1,
+      "likes": 5108,
+      "tv_url": "https://www.tradingview.com/script/oOq34mNK/",
+      "sha256": "ee6c0e4de323f48b0fe7977ef1f038ee64605ff5371860a4c333b20df780a014",
+      "status": "ok",
+      "level": "repaint",
+      "bars": 33881,
+      "run_sec": 15.591,
+      "ms_per_bar": 0.4602,
+      "compared_at": "2026-12-07",
+      "data": {
+        "symbol": "BINANCE:BTCUSDT",
+        "timeframe": "30",
+        "from": "2025-01-01T00:00:00+00:00",
+        "to": "2026-12-07T20:00:00+00:00",
+        "bars": 33881,
+        "security": [
+          {
+            "symbol": "BINANCE:BTCUSDT",
+            "timeframe": "D",
+            "from": "2017-08-17T00:00:00+00:00",
+            "to": "2026-12-07T00:00:00+00:00",
+            "bars": 3400
+          },
+          {
+            "symbol": "BINANCE:BTCUSDT",
+            "timeframe": "W",
+            "from": "2017-08-14T00:00:00+00:00",
+            "to": "2026-12-07T00:00:00+00:00",
+            "bars": 487
+          },
+          {
+            "symbol": "BINANCE:BTCUSDT",
+            "timeframe": "M",
+            "from": "2017-08-01T00:00:00+00:00",
+            "to": "2026-12-01T00:00:00+00:00",
+            "bars": 113
+          }
+        ]
+      },
+      "plot": {
+        "cols": 24,
+        "match_pct": 0.51771,
+        "worst_col": "Daily Close",
+        "pearson_min": 0.996723,
+        "bars_numeric": 135520,
+        "num_match_pct": 0.51771,
+        "na_struct_mismatch": 0,
+        "exact_pct": 0.51771,
+        "max_abs": 19595.75,
+        "max_rel": 0.252042
+      },
+      "fidelity": "band",
+      "repaint": {
+        "proven": true,
+        "channel": "plots",
+        "lookahead_plot_match_pct": 1.0,
+        "lookahead_plot_exact_pct": 1.0,
+        "lookahead_trade_match_pct": null,
+        "lookahead_net_profit_match": ""
+      }
+    },
+    {
+      "id": "PUB;ef4f0fcf9c264e9787f3ee352ba190fd",
+      "kind": "indicator",
+      "name": "RSI Shift Zone [ChartPrime]",
+      "author": "ChartPrime",
+      "license": "MPL-2.0",
+      "version": "2",
+      "pine_version": 6,
+      "likes": 5108,
+      "tv_url": "https://www.tradingview.com/script/5azMGL1V/",
+      "sha256": "f1c4925078de83eb413256db60738caeaa652abb8f184e65e8e6fd6917ff89ed",
+      "status": "ok",
+      "level": "verified",
+      "bars": 33881,
+      "run_sec": 2.658,
+      "ms_per_bar": 0.0785,
+      "compared_at": "2026-12-07",
+      "data": {
+        "symbol": "BINANCE:BTCUSDT",
+        "timeframe": "30",
+        "from": "2025-01-01T00:00:00+00:00",
+        "to": "2026-12-07T20:00:00+00:00",
+        "bars": 33881
+      },
+      "plot": {
+        "cols": 10,
+        "match_pct": 1.0,
+        "worst_col": "",
+        "pearson_min": 1.0,
+        "bars_numeric": 331370,
+        "num_match_pct": 1.0,
+        "na_struct_mismatch": 0,
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "fidelity": "exact"
     },
     {
       "id": "PUB;b0da8132cf1e47f99cbba2e41eabe62b",
@@ -59411,6 +59632,104 @@ window.WILD_DATA = {
       }
     },
     {
+      "id": "PUB;16b9339f3383471d8e92bc36e8ba121a",
+      "kind": "strategy",
+      "name": "Pivot Percentile Trend - Strategy [presentTrading]",
+      "author": "PresentTrading",
+      "license": "MPL-2.0",
+      "version": "1",
+      "pine_version": 5,
+      "likes": 725,
+      "tv_url": "https://www.tradingview.com/script/XJfWHHEc/",
+      "sha256": "a3d4ed2be2d104d791e659b83417196747e27527cafbfe4ba943941c8c6d0612",
+      "status": "ok",
+      "level": "verified",
+      "bars": 33880,
+      "run_sec": 16.45,
+      "ms_per_bar": 0.4855,
+      "compared_at": "2026-12-07",
+      "data": {
+        "symbol": "BINANCE:BTCUSDT",
+        "timeframe": "30",
+        "from": "2025-01-01T00:00:00+00:00",
+        "to": "2026-12-07T19:30:00+00:00",
+        "bars": 33880
+      },
+      "plot": {
+        "cols": 7,
+        "match_pct": 1.0,
+        "worst_col": "",
+        "pearson_min": 1.0,
+        "bars_numeric": 135977,
+        "num_match_pct": 1.0,
+        "na_struct_mismatch": 0,
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "fidelity": "exact",
+      "trades": {
+        "tv": 274,
+        "pc": 274,
+        "trade_match_pct": 1.0,
+        "entry_match_pct": 1.0,
+        "exit_match_pct": 1.0,
+        "extra_entries": 0,
+        "tv_net_profit": -630.07196,
+        "pc_net_profit": -630.07196,
+        "net_profit_match": true
+      }
+    },
+    {
+      "id": "PUB;739575c164ef4ab7ba43a141bee446bc",
+      "kind": "strategy",
+      "name": "Volume fight strategy",
+      "author": "Shuttle_Club",
+      "license": "MPL-2.0",
+      "version": "1",
+      "pine_version": 5,
+      "likes": 721,
+      "tv_url": "https://www.tradingview.com/script/alrI0TBw/",
+      "sha256": "6e277ccf4f6d12fb5d129386ae216f767a0010f62de4c3f37d286247e19a3576",
+      "status": "ok",
+      "level": "verified",
+      "bars": 33880,
+      "run_sec": 2.202,
+      "ms_per_bar": 0.065,
+      "compared_at": "2026-12-07",
+      "data": {
+        "symbol": "BINANCE:BTCUSDT",
+        "timeframe": "30",
+        "from": "2025-01-01T00:00:00+00:00",
+        "to": "2026-12-07T19:30:00+00:00",
+        "bars": 33880
+      },
+      "plot": {
+        "cols": 3,
+        "match_pct": 1.0,
+        "worst_col": "",
+        "pearson_min": 1.0,
+        "bars_numeric": 101617,
+        "num_match_pct": 1.0,
+        "na_struct_mismatch": 0,
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "fidelity": "exact",
+      "trades": {
+        "tv": 1940,
+        "pc": 1940,
+        "trade_match_pct": 1.0,
+        "entry_match_pct": 1.0,
+        "exit_match_pct": 1.0,
+        "extra_entries": 0,
+        "tv_net_profit": -7357.488281,
+        "pc_net_profit": -7357.488281,
+        "net_profit_match": true
+      }
+    },
+    {
       "id": "PUB;4c8bdb520d8e4286b6948c2fd569d92c",
       "kind": "indicator",
       "name": "Auto Trend Lines + Signals + Supertrend",
@@ -59451,6 +59770,361 @@ window.WILD_DATA = {
         "exp",
         "log"
       ]
+    },
+    {
+      "id": "PUB;1788",
+      "kind": "strategy",
+      "name": "[STRATEGY][RS]MA Strategy test V0",
+      "author": "RicardoSantos",
+      "license": "none",
+      "version": "-1",
+      "pine_version": 2,
+      "likes": 718,
+      "tv_url": "https://www.tradingview.com/script/UYfjzdfA/",
+      "sha256": "e468bf188f4251a2de881fbc90a430670dec35802d8a25fb95fa6b037719d61f",
+      "status": "ok",
+      "level": "verified",
+      "bars": 33880,
+      "run_sec": 2.111,
+      "ms_per_bar": 0.0623,
+      "compared_at": "2026-12-07",
+      "data": {
+        "symbol": "BINANCE:BTCUSDT",
+        "timeframe": "30",
+        "from": "2025-01-01T00:00:00+00:00",
+        "to": "2026-12-07T19:30:00+00:00",
+        "bars": 33880
+      },
+      "plot": {
+        "cols": 2,
+        "match_pct": 1.0,
+        "worst_col": "",
+        "pearson_min": 1.0,
+        "bars_numeric": 67710,
+        "num_match_pct": 1.0,
+        "na_struct_mismatch": 0,
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "fidelity": "exact",
+      "trades": {
+        "tv": 1133,
+        "pc": 1133,
+        "trade_match_pct": 1.0,
+        "entry_match_pct": 1.0,
+        "exit_match_pct": 1.0,
+        "extra_entries": 0,
+        "tv_net_profit": 542.659058,
+        "pc_net_profit": 542.659058,
+        "net_profit_match": true
+      }
+    },
+    {
+      "id": "PUB;0316b2c836ad453cb995adda188c8855",
+      "kind": "strategy",
+      "name": "Crypto MVRV ZScore - Strategy [PresentTrading]",
+      "author": "PresentTrading",
+      "license": "MPL-2.0",
+      "version": "1",
+      "pine_version": 5,
+      "likes": 717,
+      "tv_url": "https://www.tradingview.com/script/czUjU1Zi/",
+      "sha256": "d3735805e80690cf3327ddaa6145e97bdb8bb836b4ed4ee53228a280e9658ba0",
+      "status": "ok",
+      "level": "verified",
+      "bars": 33881,
+      "run_sec": 23.658,
+      "ms_per_bar": 0.6983,
+      "compared_at": "2026-12-07",
+      "data": {
+        "symbol": "BINANCE:BTCUSDT",
+        "timeframe": "30",
+        "from": "2025-01-01T00:00:00+00:00",
+        "to": "2026-12-07T20:00:00+00:00",
+        "bars": 33881,
+        "security": [
+          {
+            "symbol": "GLASSNODE:BTC_MARKETCAP",
+            "timeframe": "D",
+            "from": "2024-12-31T00:00:00+00:00",
+            "to": "2026-12-06T00:00:00+00:00",
+            "bars": 705
+          },
+          {
+            "symbol": "COINMETRICS:BTC_MARKETCAPREAL",
+            "timeframe": "D",
+            "from": "2024-12-31T00:00:00+00:00",
+            "to": "2026-12-06T00:00:00+00:00",
+            "bars": 706
+          }
+        ]
+      },
+      "plot": {
+        "cols": 1,
+        "match_pct": 1.0,
+        "worst_col": "",
+        "pearson_min": 1.0,
+        "bars_numeric": 33581,
+        "num_match_pct": 1.0,
+        "na_struct_mismatch": 0,
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "fidelity": "exact",
+      "trades": {
+        "tv": 143,
+        "pc": 143,
+        "trade_match_pct": 1.0,
+        "entry_match_pct": 1.0,
+        "exit_match_pct": 1.0,
+        "extra_entries": 0,
+        "tv_net_profit": -132.452438,
+        "pc_net_profit": -132.452438,
+        "net_profit_match": true
+      }
+    },
+    {
+      "id": "PUB;49b66a3feda5402dbd4807e44541bac6",
+      "kind": "strategy",
+      "name": "SuperTrend - Custom Screener and Dynamic Alerts",
+      "author": "sharaaU7",
+      "license": "MPL-2.0",
+      "version": "2",
+      "pine_version": 4,
+      "likes": 717,
+      "tv_url": "https://www.tradingview.com/script/j0IOCx2L/",
+      "sha256": "d77500670918c136b07d47cb5e8e367c073b2f3b99d42382c5ab6b08eadfd332",
+      "status": "ok",
+      "level": "verified",
+      "bars": 33880,
+      "run_sec": 25.812,
+      "ms_per_bar": 0.7619,
+      "compared_at": "2026-12-07",
+      "data": {
+        "symbol": "BINANCE:BTCUSDT",
+        "timeframe": "30",
+        "from": "2025-01-01T00:00:00+00:00",
+        "to": "2026-12-07T19:30:00+00:00",
+        "bars": 33880,
+        "security": [
+          {
+            "symbol": "BINANCE:BTCUSDT",
+            "timeframe": "D",
+            "from": "2017-10-01T00:00:00+00:00",
+            "to": "2026-12-07T00:00:00+00:00",
+            "bars": 3355
+          },
+          {
+            "symbol": "DJI",
+            "timeframe": "D",
+            "from": "1970-01-02T14:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 14356
+          },
+          {
+            "symbol": "DJI",
+            "timeframe": "30",
+            "from": "2021-01-04T14:30:00+00:00",
+            "to": "2026-12-07T19:30:00+00:00",
+            "bars": 19298
+          },
+          {
+            "symbol": "IXIC",
+            "timeframe": "D",
+            "from": "1971-02-05T14:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 14077
+          },
+          {
+            "symbol": "IXIC",
+            "timeframe": "30",
+            "from": "2022-01-03T14:30:00+00:00",
+            "to": "2026-12-07T19:30:00+00:00",
+            "bars": 17262
+          },
+          {
+            "symbol": "SPX",
+            "timeframe": "D",
+            "from": "1970-01-02T14:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 14388
+          },
+          {
+            "symbol": "SPX",
+            "timeframe": "30",
+            "from": "2021-01-04T14:30:00+00:00",
+            "to": "2026-12-07T19:30:00+00:00",
+            "bars": 20776
+          },
+          {
+            "symbol": "RUT",
+            "timeframe": "D",
+            "from": "1987-06-29T13:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 9935
+          },
+          {
+            "symbol": "RUT",
+            "timeframe": "30",
+            "from": "2021-01-04T14:30:00+00:00",
+            "to": "2026-12-07T19:30:00+00:00",
+            "bars": 20772
+          },
+          {
+            "symbol": "AAPL",
+            "timeframe": "D",
+            "from": "1980-12-12T14:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 11583
+          },
+          {
+            "symbol": "AAPL",
+            "timeframe": "30",
+            "from": "2021-01-04T14:30:00+00:00",
+            "to": "2026-12-07T19:30:00+00:00",
+            "bars": 19288
+          },
+          {
+            "symbol": "AMZN",
+            "timeframe": "D",
+            "from": "1997-05-15T13:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 7437
+          },
+          {
+            "symbol": "AMZN",
+            "timeframe": "30",
+            "from": "2021-01-04T14:30:00+00:00",
+            "to": "2026-12-07T19:30:00+00:00",
+            "bars": 19288
+          },
+          {
+            "symbol": "FB",
+            "timeframe": "D",
+            "from": "2025-06-26T13:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 365
+          },
+          {
+            "symbol": "FB",
+            "timeframe": "30",
+            "from": "2025-06-27T13:30:00+00:00",
+            "to": "2026-12-07T17:00:00+00:00",
+            "bars": 785
+          },
+          {
+            "symbol": "GOOG",
+            "timeframe": "D",
+            "from": "2014-03-27T13:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 3194
+          },
+          {
+            "symbol": "GOOG",
+            "timeframe": "30",
+            "from": "2021-01-04T14:30:00+00:00",
+            "to": "2026-12-07T19:30:00+00:00",
+            "bars": 19256
+          },
+          {
+            "symbol": "NFLX",
+            "timeframe": "D",
+            "from": "2002-05-23T13:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 6175
+          },
+          {
+            "symbol": "NFLX",
+            "timeframe": "30",
+            "from": "2021-01-04T14:30:00+00:00",
+            "to": "2026-12-07T19:30:00+00:00",
+            "bars": 19288
+          },
+          {
+            "symbol": "MSFT",
+            "timeframe": "D",
+            "from": "1986-03-13T14:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 10263
+          },
+          {
+            "symbol": "MSFT",
+            "timeframe": "30",
+            "from": "2021-01-04T14:30:00+00:00",
+            "to": "2026-12-07T19:30:00+00:00",
+            "bars": 19288
+          },
+          {
+            "symbol": "NVDA",
+            "timeframe": "D",
+            "from": "1999-01-22T14:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 7012
+          },
+          {
+            "symbol": "NVDA",
+            "timeframe": "30",
+            "from": "2021-01-04T14:30:00+00:00",
+            "to": "2026-12-07T19:30:00+00:00",
+            "bars": 19288
+          },
+          {
+            "symbol": "FDX",
+            "timeframe": "D",
+            "from": "1978-04-12T14:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 12264
+          },
+          {
+            "symbol": "FDX",
+            "timeframe": "30",
+            "from": "2021-01-04T14:30:00+00:00",
+            "to": "2026-12-07T19:30:00+00:00",
+            "bars": 19284
+          },
+          {
+            "symbol": "GLD",
+            "timeframe": "D",
+            "from": "2004-11-18T14:30:00+00:00",
+            "to": "2026-12-07T14:30:00+00:00",
+            "bars": 5547
+          },
+          {
+            "symbol": "GLD",
+            "timeframe": "30",
+            "from": "2021-01-04T14:30:00+00:00",
+            "to": "2026-12-07T19:30:00+00:00",
+            "bars": 19288
+          }
+        ]
+      },
+      "plot": {
+        "cols": 2,
+        "match_pct": 1.0,
+        "worst_col": "",
+        "pearson_min": 1.0,
+        "bars_numeric": 67742,
+        "num_match_pct": 1.0,
+        "na_struct_mismatch": 0,
+        "exact_pct": 1.0,
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "fidelity": "exact",
+      "lookahead_checked": true,
+      "trades": {
+        "tv": 805,
+        "pc": 805,
+        "trade_match_pct": 1.0,
+        "entry_match_pct": 1.0,
+        "exit_match_pct": 1.0,
+        "extra_entries": 0,
+        "tv_net_profit": 63252.53125,
+        "pc_net_profit": 63252.53125,
+        "net_profit_match": true
+      }
     },
     {
       "id": "PUB;4805911a4bba458eb8fe9301040b291e",
