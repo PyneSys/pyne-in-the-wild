@@ -540,16 +540,21 @@
   <url><loc>https://wild.pynesys.io/scripts/machine-learning-price-target-prediction-signals-algoalpha-3MHPrjD5</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/stoch-vx3-xAPlG1uS</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/imba-lance-algo-xW8hYdbL</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/moving-average-exponential-x-4-uKFF7Vc3</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/market-structure-breakers-luxalgo-cONRD5q4</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/market-trend-levels-detector-bigbeluga-elXkIOoM</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/cm-stochastic-highlight-bars-bljQFxOY</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/atr-trailing-stoploss-sLXhpDO8</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/market-structure-trend-targets-chartprime-F3b5dGLx</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/macd-divergences-by-daviddtech-soSwR4mX</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/vix-fix-stochrsi-strategy-TDxSLJRA</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/inverse-fvg-with-rejections-tfo-arQP5Q2f</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/buy-sell-signals-with-support-resistance-investyourasset-fa5ADgD2</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/backtesting-trading-engine-pinecoders-dYqL95JB</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/candlesticks-patterns-identified-BK4lEoKq</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/trendlines-2x-wmfD15eY</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/liquidity-entry-zones-z3UjniQ6</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/intraday-ts-bb-buy-sell-squeeze-mom-adx-dmi-opkkK4oM</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/machine-learning-logistic-regression-49YIV1jW</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/poor-man-s-volume-clusters-eksYnVaP</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/volume-heatmap-divergence-bigbeluga-3DTOFolH</loc><lastmod>2026-12-03</lastmod></url>
@@ -1249,8 +1254,11 @@
   <url><loc>https://wild.pynesys.io/scripts/auto-fib-golden-pocket-band-strategy-with-buy-signals-zXerPHbi</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/linear-regression-channel-breakout-strategy-7USLDe0j</loc><lastmod>2026-10-02</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/mcginley-t3-flow-campaign-nick789-v-1-Hrc7Gfqe</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/simple-supertrend-strategy-for-btcusd-4h-N0nYQBlh</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/atr-rsi-strategy-v2-with-no-repaint-liwei666-mqh6UJ9p</loc><lastmod>2026-10-02</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/senkou-span-cross-strategy-krypt-ZmQSRFQ4</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/high-gain-volume-strategy-only-2-candles-Lfy24cmy</loc><lastmod>2026-10-02</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/botbot-3ODyRfFl</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/gaussian-channel-strategy-erJi1tWf</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/turtle-trader-strategy-ZSJlXc15</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/fractal-proximity-ma-aligment-scalping-strategy-M9mByw1M</loc><lastmod>2026-12-03</lastmod></url>
