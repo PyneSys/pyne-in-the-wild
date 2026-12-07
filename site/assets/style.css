@@ -1539,6 +1539,7 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
   word-break: break-all;
   color: var(--text);
 }
+.detail-note { margin: 0.6rem 0 0; font-size: 0.76rem; color: var(--text-light); }
 .detail-link { font-size: 0.84rem; font-weight: 600; }
 .detail-permalink { display: block; margin-top: 0.45rem; }
 

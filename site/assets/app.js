@@ -174,6 +174,7 @@
     `<span class="k">symbol</span>      = ${D.symbol}`,
     `<span class="k">timeframe</span>   = ${D.timeframe_min} min`,
     ...(D.own_market_scripts ? [`<span class="k">exceptions</span>  = ${D.own_market_scripts} scripts on their own market`] : []),
+    ...(D.changed_input_scripts ? [`<span class="k">inputs</span>      = ${D.changed_input_scripts} script${D.changed_input_scripts === 1 ? '' : 's'} with changed settings`] : []),
     `<span class="k">bars</span>        = 25,000+ per script`,
     `<span class="k">ulp_limit</span>   = ${D.tolerances.ulp_limit} (libm tier)`,
     `<span class="k">rel_tol</span>     = ${numRepr(D.tolerances.rel_tol)}`,

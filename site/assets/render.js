@@ -498,10 +498,21 @@
       src.push(['Script revision', `v${esc(s.version)}`, '']);
       src.push(['License', s.license && s.license !== 'none' ? esc(s.license) : 'unspecified', '']);
 
+      // Inputs measured instead of the script's defaults: at its defaults the script
+      // places no orders, so both engines ran it with these settings changed.
+      const settings = Object.entries(s.inputs || {}).map(([title, value]) =>
+        [esc(title), esc(JSON.stringify(value)), '']);
+
       const cols = [];
       if (acc.length) cols.push(`<div class="detail-block"><h4>Accuracy</h4>${facts(acc)}</div>`);
       if (run.length) cols.push(`<div class="detail-block"><h4>Run</h4>${facts(run)}</div>`);
       if (win.length) cols.push(`<div class="detail-block"><h4>Data window</h4>${facts(win)}</div>`);
+      if (settings.length) {
+        cols.push(
+          `<div class="detail-block"><h4>Changed settings</h4>${facts(settings)}` +
+          `<p class="detail-note">Measured with these inputs instead of the script's ` +
+          `defaults, on TradingView and PyneCore alike.</p></div>`);
+      }
       const tvUrl = tvScriptUrl(s.tv_url);
       cols.push(
         `<div class="detail-block"><h4>Source</h4>${facts(src)}` +
