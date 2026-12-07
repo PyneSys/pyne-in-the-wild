@@ -52,6 +52,7 @@
   <url><loc>https://wild.pynesys.io/scripts/page-50</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/page-51</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/page-52</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/page-53</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/squeeze-momentum-indicator-lazybear-nqQ1DT5a</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/macd-custom-indicator-multiple-time-frame-all-available-opti-OQx7vju0</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/supertrend-r6dAP7yi</loc><lastmod>2026-12-03</lastmod></url>
@@ -555,16 +556,21 @@
   <url><loc>https://wild.pynesys.io/scripts/trendlines-2x-wmfD15eY</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/liquidity-entry-zones-z3UjniQ6</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/intraday-ts-bb-buy-sell-squeeze-mom-adx-dmi-opkkK4oM</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/cm-pivot-points-custom-8J7SSNmo</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/machine-learning-logistic-regression-49YIV1jW</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/poor-man-s-volume-clusters-eksYnVaP</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/high-volume-pivot-support-resistance-zones-bigbeluga-AFbHxgBM</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/volume-heatmap-divergence-bigbeluga-3DTOFolH</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/fair-value-bands-flowly-indicators-eos9U1qM</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/best-support-and-resistance-indicator-v1-forexbee-EaDischm</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/ichimoku-kinko-hyo-by-kivanc-fr3762-X4pwbIqa</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/higher-timeframe-high-low-chartprime-foH3S980</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/breakout-volume-delta-flux-charts-BsWaPtEz</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/adr-average-daily-range-by-mikec-aka-thescrutiniser-6KVjtmOY</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/volume-divergence-by-mm-oOODs8xN</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/orderblocks-nephew-sam-open-source-RYdxzDIE</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/volume-bubbles-quantalgo-CjNK8au1</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/price-action-trading-system-v0-3-by-justunclel-jylMOfmE</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/fibonacci-entry-bands-algoalpha-UkJ3jOEF</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/relative-strength-of-a-stock-OhSlks3B</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/waindrops-makit0-dJr8hv4v</loc><lastmod>2026-12-03</lastmod></url>
@@ -1259,11 +1265,16 @@
   <url><loc>https://wild.pynesys.io/scripts/senkou-span-cross-strategy-krypt-ZmQSRFQ4</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/high-gain-volume-strategy-only-2-candles-Lfy24cmy</loc><lastmod>2026-10-02</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/botbot-3ODyRfFl</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/halftrend-snipermonkey-0vvrOpg1</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/nvt-signal-with-rma-and-thresholds-strategy-backtest-B0UQX9Mf</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/gaussian-channel-strategy-erJi1tWf</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/turtle-trader-strategy-ZSJlXc15</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/fractal-proximity-ma-aligment-scalping-strategy-M9mByw1M</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/inside-bar-strategy-w-sl-JeW4LqUA</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/rob-booker-adx-breakout-updated-to-pinescript-v5-qoaam9SI</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/trendshift-supertrend-adx-regime-adaptive-strategy-TbK1rB5B</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/combo-backtest-123-reversal-high-and-low-levels-HB5cmsDZ</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://wild.pynesys.io/scripts/grid-bot-backtesting-kbMsMwB8</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/adaptive-fibonacci-pullback-system-fibonacciflux-bOcHnaiQ</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/crossing-moving-averages-with-adx-filter-gHYXDzo7</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://wild.pynesys.io/scripts/hulk-grid-algorithm-v2-the-quant-science-JDeL8FAl</loc><lastmod>2026-12-03</lastmod></url>
