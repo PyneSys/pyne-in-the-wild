@@ -605,6 +605,19 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.86em; }
   border-bottom: 1px solid rgba(100, 116, 139, 0.3);
 }
 .version-table thead th[title] { cursor: help; }
+.version-table .column-help {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1em;
+  height: 1em;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 0.72rem;
+  line-height: 1;
+  vertical-align: middle;
+  letter-spacing: 0;
+}
 .version-table .vt-ver { font-family: var(--font-mono); font-weight: 600; }
 .version-table tbody tr:last-child td { border-bottom: none; }
 
