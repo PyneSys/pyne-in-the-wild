@@ -7,6 +7,44 @@
 
   const $ = (sel) => document.querySelector(sel);
 
+  /* ---------- table column help ---------- */
+
+  const columnTooltip = document.createElement('div');
+  columnTooltip.className = 'column-tooltip';
+  columnTooltip.hidden = true;
+  columnTooltip.setAttribute('aria-hidden', 'true');
+  document.body.append(columnTooltip);
+
+  function showColumnTooltip(button) {
+    columnTooltip.textContent = button.getAttribute('aria-label');
+    columnTooltip.hidden = false;
+    const rect = button.getBoundingClientRect();
+    const { width, height } = columnTooltip.getBoundingClientRect();
+    const left = Math.max(8, Math.min(rect.left + rect.width / 2 - width / 2,
+      document.documentElement.clientWidth - width - 8));
+    const top = rect.bottom + height + 8 <= window.innerHeight
+      ? rect.bottom + 8 : Math.max(8, rect.top - height - 8);
+    columnTooltip.style.left = `${left}px`;
+    columnTooltip.style.top = `${top}px`;
+  }
+
+  function hideColumnTooltip() {
+    columnTooltip.hidden = true;
+  }
+
+  document.querySelectorAll('.column-help').forEach((button) => {
+    button.addEventListener('pointerenter', () => showColumnTooltip(button));
+    button.addEventListener('pointerleave', hideColumnTooltip);
+    button.addEventListener('focus', () => showColumnTooltip(button));
+    button.addEventListener('blur', hideColumnTooltip);
+    button.addEventListener('click', () => showColumnTooltip(button));
+    button.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') hideColumnTooltip();
+    });
+  });
+  window.addEventListener('scroll', hideColumnTooltip, { capture: true, passive: true });
+  window.addEventListener('resize', hideColumnTooltip);
+
   // Row rendering lives in the shared render.js module (single source of truth),
   // so the static prerender (tools/prerender.mjs) and this client renderer emit
   // byte-identical HTML — hydration adopts the prerendered rows without a reflow.
@@ -446,6 +484,7 @@
   }
 
   thead.addEventListener('click', (ev) => {
+    if (ev.target.closest('.column-help')) return;
     const th = ev.target.closest('.th-sort');
     if (!th) return;
     const key = th.dataset.sort;
