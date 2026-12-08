@@ -9373,8 +9373,8 @@ window.WILD_DATA = {
       "status": "ok",
       "level": "verified",
       "bars": 33911,
-      "run_sec": 6.185,
-      "ms_per_bar": 0.224,
+      "run_sec": 1.938,
+      "ms_per_bar": 7.9748,
       "compared_at": "2026-12-08",
       "inputs": {
         "  Chart Overlay": "Moving Average Ribbon"
