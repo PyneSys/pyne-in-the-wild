@@ -1237,6 +1237,7 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
   white-space: nowrap;
 }
 .script-table tbody td.th-center { text-align: center; }
+.script-table tbody td:nth-child(2) { white-space: nowrap; }
 
 .script-row { cursor: pointer; transition: background 0.15s ease; }
 .script-row:hover { background: rgba(76, 175, 80, 0.05); }
