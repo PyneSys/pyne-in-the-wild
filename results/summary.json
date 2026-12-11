@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "symbol": "BINANCE:BTCUSDT",
   "timeframe": "30",
   "instruments": [
     {
       "symbol": "BINANCE:BTCUSDT",
       "timeframe": "30",
-      "scripts": 1344
+      "scripts": 1339
     },
     {
       "symbol": "BINANCE:BTCUSDT",
       "timeframe": "240",
-      "scripts": 34
+      "scripts": 35
     },
     {
       "symbol": "BINANCE:BTCUSDT",
       "timeframe": "D",
-      "scripts": 11
+      "scripts": 12
     },
     {
       "symbol": "CAPITALCOM:EURUSD",
@@ -26,7 +26,7 @@
     {
       "symbol": "AMEX:SPY",
       "timeframe": "5",
-      "scripts": 3
+      "scripts": 4
     },
     {
       "symbol": "BINANCE:BTCUSDT",
@@ -89,6 +89,16 @@
       "scripts": 1
     },
     {
+      "symbol": "BITSTAMP:BTCUSD",
+      "timeframe": "1W",
+      "scripts": 1
+    },
+    {
+      "symbol": "BITSTAMP:BTCUSD",
+      "timeframe": "D",
+      "scripts": 1
+    },
+    {
       "symbol": "BYBIT:WIFUSDT.P",
       "timeframe": "5",
       "scripts": 1
@@ -134,8 +144,8 @@
       "compared": 1254
     },
     "band_scripts": [],
-    "bars_compared": 194023952,
-    "bars_exact": 194023952,
+    "bars_compared": 193887533,
+    "bars_exact": 193887533,
     "bars_exact_rate": 1.0,
     "max_rel": 0.0,
     "ulp_limit": 64
@@ -196,7 +206,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 661,
+      "n": 667,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -205,7 +215,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 661,
+      "n": 667,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -214,7 +224,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 661,
+      "n": 667,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -223,7 +233,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 661,
+      "n": 667,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -233,7 +243,7 @@
       "mean": 0.0,
       "min": 0.0,
       "max": 0.0,
-      "n": 661,
+      "n": 667,
       "p25": 0.0,
       "p75": 0.0
     },
