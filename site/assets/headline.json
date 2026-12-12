@@ -1,6 +1,6 @@
 {
   "url": "https://wild.pynesys.io/",
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "symbol": "BINANCE:BTCUSDT",
   "timeframe_min": "30",
   "scripts_total": "1,453",
@@ -22,8 +22,8 @@
   "divergent": "0",
   "strategies_compared": "681",
   "strategy_trades": "607,476",
-  "bars_compared": "196,144,324",
-  "bars_compared_millions": "196",
+  "bars_compared": "244,534,909",
+  "bars_compared_millions": "245",
   "bars_exact_pct": "100.000",
   "bars_rest_pct": "0.000",
   "scripts_bit_exact": "1,277",

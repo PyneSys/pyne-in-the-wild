@@ -130,6 +130,7 @@
       const mr = s.plot.max_rel;
       if (mr != null && mr > 0) {
         const sig = Math.max(0, Math.floor(-Math.log10(mr)));
+        if (sig === 0) return { text: 'a different value', detail: 'on at least one bar' };
         return { text: `${sci(mr)} relative`, detail: `~${sig} significant figures` };
       }
       const ma = s.plot.max_abs;
@@ -336,7 +337,16 @@
           `<span>Plot match vs TradingView</span><span class="pct">${matchPct(s.plot.match_pct, 1)}</span></div>` +
           `<div class="match-bar"><div class="match-bar-fill" data-width="${s.plot.match_pct * 100}"></div></div></div>`;
       }
-      if (s.repaint && s.repaint.proven) {
+      if (s.repaint && s.repaint.proven && s.repaint.channel === 'tv_leak') {
+        const la = s.repaint.lookahead_plot_match_pct;
+        html +=
+          `<p class="sc-repaint">Lookahead on TradingView's side, measured. The script does not ask ` +
+          `for lookahead, yet its TradingView reference carries each higher-timeframe period's ` +
+          `final value from the first bar of that period on. The script was run once more with its ` +
+          `higher-timeframe requests read that way: that run matches the reference ` +
+          `${la != null ? matchPct(la, 2) : dash}, while PyneCore's own run, which waits for the ` +
+          `period to close, does not. Kept out of the accuracy score.</p>`;
+      } else if (s.repaint && s.repaint.proven) {
         const r = s.repaint;
         const what = r.channel === 'trades' ? 'trades' : 'plots';
         const la = r.channel === 'trades' ? r.lookahead_trade_match_pct : r.lookahead_plot_match_pct;
