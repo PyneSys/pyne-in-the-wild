@@ -6,7 +6,7 @@
     {
       "symbol": "BINANCE:BTCUSDT",
       "timeframe": "30",
-      "scripts": 1380
+      "scripts": 1389
     },
     {
       "symbol": "BINANCE:BTCUSDT",
@@ -26,7 +26,7 @@
     {
       "symbol": "AMEX:SPY",
       "timeframe": "5",
-      "scripts": 4
+      "scripts": 5
     },
     {
       "symbol": "CAPITALCOM:EURUSD",
@@ -148,38 +148,38 @@
   },
   "fidelity": {
     "scripts": {
-      "exact": 1296,
+      "exact": 1304,
       "libm": 0,
       "band": 0,
-      "compared": 1296
+      "compared": 1304
     },
     "band_scripts": [],
-    "bars_compared": 247485259,
-    "bars_exact": 247485259,
+    "bars_compared": 249042756,
+    "bars_exact": 249042756,
     "bars_exact_rate": 1.0,
     "max_rel": 0.0,
     "ulp_limit": 64
   },
   "counts": {
-    "total": 1473,
-    "indicators": 735,
-    "strategies": 738,
-    "compiled": 1473,
+    "total": 1483,
+    "indicators": 740,
+    "strategies": 743,
+    "compiled": 1483,
     "compile_fail": 0,
-    "tv_ok": 1464,
-    "pyne_ok": 1473,
+    "tv_ok": 1474,
+    "pyne_ok": 1483,
     "trade_divergence": 13
   },
   "compile_rate": 1.0,
   "run_rate": 1.0,
   "indicators": {
-    "n_with_plots_compared": 705,
+    "n_with_plots_compared": 710,
     "plot_match_pct": {
       "median": 1.0,
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 705,
+      "n": 710,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -188,7 +188,7 @@
       "mean": 0.0,
       "min": 0.0,
       "max": 0.0,
-      "n": 693,
+      "n": 698,
       "p25": 0.0,
       "p75": 0.0
     },
@@ -197,26 +197,26 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 693,
+      "n": 698,
       "p25": 1.0,
       "p75": 1.0
     },
-    "fully_matching_scripts": 705,
+    "fully_matching_scripts": 710,
     "match_pct_histogram": {
-      "1.0": 705,
+      "1.0": 710,
       "0.99-1.0": 0,
       "0.9-0.99": 0,
       "<0.9": 0
     }
   },
   "strategies": {
-    "n": 738,
+    "n": 743,
     "entry_match_pct": {
       "median": 1.0,
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 691,
+      "n": 696,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -225,7 +225,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 691,
+      "n": 696,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -234,7 +234,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 691,
+      "n": 696,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -243,7 +243,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 691,
+      "n": 696,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -253,11 +253,11 @@
       "mean": 0.0,
       "min": 0.0,
       "max": 0.0,
-      "n": 691,
+      "n": 696,
       "p25": 0.0,
       "p75": 0.0
     },
-    "trade_count_exact_match": 691,
+    "trade_count_exact_match": 696,
     "sub_tick_excluded": {
       "scripts": 0,
       "trades": 0
