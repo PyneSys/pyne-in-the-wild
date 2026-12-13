@@ -126,7 +126,7 @@
 
   // Tiers that only ever account for scripts held out of the accuracy score, so
   // they are shown only while the corpus actually has one (see the legend below).
-  const EXCLUSION_TIERS = ['repaint', 'data_limited'];
+  const EXCLUSION_TIERS = ['repaint', 'data_limited', 'tv_bug'];
 
   // Donut
   const segs = [
@@ -134,6 +134,7 @@
     { tier: 'divergent', id: 'seg-divergent', n: D.totals.divergent || 0, label: 'Diverges from TradingView', color: 'var(--amber)' },
     { tier: 'repaint', id: 'seg-repaint', n: D.totals.repaint || 0, label: 'Higher-timeframe lookahead', color: 'var(--violet)' },
     { tier: 'data_limited', id: 'seg-data_limited', n: D.totals.data_limited || 0, label: 'Data-limited (unavailable feed)', color: 'var(--slate)' },
+    { tier: 'tv_bug', id: 'seg-tv_bug', n: D.totals.tv_bug || 0, label: 'TradingView bug (proven)', color: 'var(--rose)' },
     { tier: 'runs', id: 'seg-runs', n: D.totals.runs, label: 'Runs (no reference output)', color: 'var(--secondary)' },
     { tier: 'failed', id: 'seg-failed', n: D.totals.failed, label: 'Run failed', color: 'var(--red)' },
   ];
@@ -254,7 +255,7 @@
   // Filter tiers, not raw levels: bit-exact is the one fidelity tier worth a chip
   // of its own (it is the headline claim). libm stays under Verified, where the
   // status cell already puts it.
-  const ALL_TIERS = ['exact', 'verified', 'divergent', 'repaint', 'data_limited', 'runs', 'failed'];
+  const ALL_TIERS = ['exact', 'verified', 'divergent', 'repaint', 'data_limited', 'tv_bug', 'runs', 'failed'];
   const ALL_KINDS = ['all', 'indicator', 'strategy'];
   const SORT_KEYS = ['name', 'kind', 'level', 'plotmatch', 'tvmatch', 'net', 'bars'];
 
@@ -350,7 +351,7 @@
   // One ladder, tightest agreement first: the fidelity tiers are the top two rungs
   // of Verified, not a separate scale, so the status column sorts through them.
   const LEVEL_RANK = {
-    exact: 0, libm: 1, verified: 2, divergent: 3, repaint: 4, data_limited: 5, runs: 6, failed: 7,
+    exact: 0, libm: 1, verified: 2, divergent: 3, repaint: 4, data_limited: 5, tv_bug: 6, runs: 7, failed: 8,
   };
   const rankTier = (s) =>
     (s.level === 'verified' && (s.fidelity === 'exact' || s.fidelity === 'libm')

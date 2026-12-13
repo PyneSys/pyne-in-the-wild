@@ -63,6 +63,7 @@
   --slate: #64748B;
   --yellow: #FED64D;
   --teal: #0D9488;
+  --rose: #C2185B;
   --dark: #212121;
   --light: #F5F5F5;
   --medium: #E0E0E0;
@@ -484,6 +485,7 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.86em; }
 #seg-divergent { stroke: var(--amber); }
 #seg-repaint { stroke: var(--violet); }
 #seg-data_limited { stroke: var(--slate); }
+#seg-tv_bug { stroke: var(--rose); }
 #seg-runs { stroke: var(--secondary); }
 #seg-failed { stroke: var(--red); }
 
@@ -1021,6 +1023,7 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.86em; }
 .chip-divergent.active { border-color: var(--amber); color: #b06f00; background: rgba(232, 131, 12, 0.08); }
 .chip-repaint.active { border-color: var(--violet); color: #5b35d6; background: rgba(124, 77, 255, 0.08); }
 .chip-data_limited.active { border-color: var(--slate); color: #475569; background: rgba(100, 116, 139, 0.1); }
+.chip-tv_bug.active { border-color: var(--rose); color: #9D174D; background: rgba(194, 24, 91, 0.1); }
 .chip-runs.active { border-color: var(--secondary); color: #1565C0; background: rgba(33, 150, 243, 0.08); }
 .chip-failed.active { border-color: var(--red); color: #c62828; background: rgba(242, 53, 72, 0.07); }
 
@@ -1249,6 +1252,9 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
 .script-row.level-data_limited > td { opacity: 0.5; }
 .script-row.level-data_limited:hover { background: rgba(100, 116, 139, 0.03); }
 .script-row.level-data_limited.open { background: rgba(100, 116, 139, 0.05); }
+.script-row.level-tv_bug > td { opacity: 0.5; }
+.script-row.level-tv_bug:hover { background: rgba(194, 24, 91, 0.03); }
+.script-row.level-tv_bug.open { background: rgba(194, 24, 91, 0.05); }
 
 .cell-name { min-width: 220px; }
 .cell-name .row-title {
@@ -1382,6 +1388,7 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
 .status-divergent { background: rgba(232, 131, 12, 0.14); color: #b06f00; }
 .status-repaint { background: rgba(124, 77, 255, 0.13); color: #5b35d6; }
 .status-data_limited { background: rgba(100, 116, 139, 0.14); color: #475569; }
+.status-tv_bug { background: rgba(194, 24, 91, 0.14); color: #9D174D; }
 .status-runs { background: rgba(33, 150, 243, 0.12); color: #1565C0; }
 .status-failed { background: rgba(242, 53, 72, 0.1); color: #c62828; }
 
@@ -1665,6 +1672,19 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
 }
 .sc-data_limited code {
   background: rgba(100, 116, 139, 0.12);
+  padding: 0.05em 0.35em;
+  border-radius: 4px;
+}
+.sc-tv_bug {
+  font-size: 0.86rem;
+  color: #9D174D;
+  background: rgba(194, 24, 91, 0.07);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 0.8rem;
+  margin: 0.4rem 0 0.9rem;
+}
+.sc-tv_bug code {
+  background: rgba(194, 24, 91, 0.12);
   padding: 0.05em 0.35em;
   border-radius: 4px;
 }

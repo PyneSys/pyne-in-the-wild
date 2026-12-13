@@ -72,6 +72,7 @@
       divergent: ['status-divergent', 'Divergent'],
       repaint: ['status-repaint', 'Lookahead'],
       data_limited: ['status-data_limited', 'Data-limited'],
+      tv_bug: ['status-tv_bug', 'TradingView bug'],
       runs: ['status-runs', 'Runs'],
       failed: ['status-failed', 'Failed'],
     };
@@ -81,6 +82,7 @@
       divergent: "Divergent: compared with TradingView's reference, but the output differs beyond tolerance. Shown as measured, not rounded up to verified.",
       repaint: "Lookahead (measured): the script's output depends on data its bars could not have had. With TradingView's future leaks restored its output changes (or TradingView's output leads it by a whole higher-timeframe period), so its TradingView reference is a lookahead result too. Kept out of the accuracy score; the entry shows what was measured.",
       data_limited: "Data-limited: the script needs a data source this comparison does not have (tick-level order flow via request.footprint). It runs with the missing feed as na, so it cannot match TradingView here. Excluded from the accuracy score.",
+      tv_bug: "TradingView bug (measured): TradingView skips a line of this script that PyneCore runs, a write to an array, map, matrix or object that TradingView wrongly takes for unused. Run without that line, PyneCore's output equals TradingView's exactly. Excluded from the accuracy score.",
       runs: 'Runs: compiled and ran on real market data without errors, but there was no comparable TradingView reference to check it against.',
       failed: 'Failed: the script did not compile or run.',
     };
@@ -379,6 +381,15 @@
           `OHLCV bars without such a feed, so the footprint is <code>na</code> and the script falls ` +
           `back to price action. It runs, but it cannot match TradingView here, so it is excluded ` +
           `from the accuracy score.</p>`;
+      }
+      if (s.tv_bug) {
+        html +=
+          `<p class="sc-tv_bug">TradingView bug. TradingView skips a line of this script: a ` +
+          `write to an array, map, matrix or object that it wrongly takes for unused, because ` +
+          `the value is read again only later in a loop or through another name. PyneCore runs ` +
+          `the line, as the script says. Run a second time without that line, PyneCore's ` +
+          `output equals TradingView's exactly, so the difference is TradingView's. The entry ` +
+          `is excluded from the accuracy score.</p>`;
       }
       if (s.sub_tick) {
         html +=

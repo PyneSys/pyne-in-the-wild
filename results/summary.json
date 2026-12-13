@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "symbol": "BINANCE:BTCUSDT",
   "timeframe": "30",
   "instruments": [
@@ -143,14 +143,14 @@
   },
   "fidelity": {
     "scripts": {
-      "exact": 1277,
+      "exact": 1276,
       "libm": 0,
       "band": 0,
-      "compared": 1277
+      "compared": 1276
     },
     "band_scripts": [],
-    "bars_compared": 244534909,
-    "bars_exact": 244534909,
+    "bars_compared": 244194159,
+    "bars_exact": 244194159,
     "bars_exact_rate": 1.0,
     "max_rel": 0.0,
     "ulp_limit": 64
@@ -168,13 +168,13 @@
   "compile_rate": 1.0,
   "run_rate": 1.0,
   "indicators": {
-    "n_with_plots_compared": 696,
+    "n_with_plots_compared": 695,
     "plot_match_pct": {
       "median": 1.0,
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 696,
+      "n": 695,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -183,7 +183,7 @@
       "mean": 0.0,
       "min": 0.0,
       "max": 0.0,
-      "n": 684,
+      "n": 683,
       "p25": 0.0,
       "p75": 0.0
     },
@@ -192,13 +192,13 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 684,
+      "n": 683,
       "p25": 1.0,
       "p75": 1.0
     },
-    "fully_matching_scripts": 696,
+    "fully_matching_scripts": 695,
     "match_pct_histogram": {
-      "1.0": 696,
+      "1.0": 695,
       "0.99-1.0": 0,
       "0.9-0.99": 0,
       "<0.9": 0
