@@ -49,7 +49,7 @@
   // so the static prerender (tools/prerender.mjs) and this client renderer emit
   // byte-identical HTML — hydration adopts the prerendered rows without a reflow.
   const R = window.WildRender.create(D);
-  const { PAGE_SIZE, fmt, pct, plotMatch, tradeMatch, renderRow, pageNumbers } = R;
+  const { PAGE_SIZE, fmt, pct, plotMatch, tradeMatch, renderRow, pageNumbers, rowView } = R;
 
   /* ---------- snapshot counters ---------- */
 
@@ -189,7 +189,7 @@
     ...(D.totals.sub_tick_excluded_trades
       ? [['Trades excluded as sub-tick decisions', `${D.totals.sub_tick_excluded_trades} of ${fmt(D.totals.trades_compared)}`]]
       : []),
-    ['Net profit within tolerance', `${Math.round(D.strategies.net_profit_match_rate * D.strategies.compared)} / ${D.strategies.compared}`],
+    ['Net profit within tolerance', `${D.strategies.net_profit_matched} / ${D.strategies.compared}`],
     ['Mean entry/exit timing match', `${pct(D.strategies.entry_match_mean, 1)} / ${pct(D.strategies.exit_match_mean, 1)}`],
   ]
     .map(([k, v]) => `<li><span>${k}</span><span class="v">${v}</span></li>`)
@@ -210,9 +210,8 @@
     (0.46 + index * 0.055).toFixed(3).replace(/0+$/, '').replace(/\.$/, '');
 
   $('#method-params').innerHTML = [
-    `<span class="k">symbol</span>      = ${D.symbol}`,
-    `<span class="k">timeframe</span>   = ${D.timeframe_min} min`,
-    ...(D.own_market_scripts ? [`<span class="k">exceptions</span>  = ${D.own_market_scripts} scripts on their own market`] : []),
+    `<span class="k">default</span>     = ${D.symbol}, ${D.timeframe_min} min`,
+    `<span class="k">markets</span>     = ${D.markets.length}, ${D.markets.reduce((n, m) => n + m.symbols.length, 0)} symbols, ${fmt(D.tests_total)} tests`,
     ...(D.changed_input_scripts ? [`<span class="k">inputs</span>      = ${D.changed_input_scripts} script${D.changed_input_scripts === 1 ? '' : 's'} with changed settings`] : []),
     `<span class="k">bars</span>        = 25,000+ per script`,
     `<span class="k">ulp_limit</span>   = ${D.tolerances.ulp_limit} (libm tier)`,
@@ -261,6 +260,11 @@
 
   const chipTier = (s) => (s.level === 'verified' && s.fidelity === 'exact' ? 'exact' : s.level);
 
+  // The market buttons are prerendered by build_site_data.py, one per market that
+  // has a test on it; the filter binds to whatever it finds.
+  const marketButtons = Array.from(document.querySelectorAll('#filter-market .filter-btn'));
+  const ALL_MARKETS = marketButtons.map((b) => b.dataset.market);
+
   // The static prerender emits one HTML file per page (/, /scripts/page-N.html);
   // when a search visitor lands on page N, start the client render on that same
   // page so the prerendered rows are the ones shown — no jump to page 1.
@@ -272,6 +276,11 @@
   }
 
   let activeKind = 'all';
+  let activeMarket = 'all';
+  // With a market selected, a script counts by its tests there alone: the row, its
+  // status chip and its sort keys all read the same narrowed view.
+  const marketPick = () => (activeMarket === 'all' ? null : (t) => t.market === activeMarket);
+  const view = (s) => rowView(s, marketPick());
   const activeTiers = new Set(ALL_TIERS);
   let query = '';
   let page = initialPage();
@@ -282,8 +291,8 @@
   // e.g. narrowing to just the failing scripts survives a reload. Guarded against a
   // missing/blocked localStorage and against stale values from an older data shape.
   // v2: the level set became a tier set (bit-exact split out of verified), so a v1
-  // value would silently hide every bit-exact row on the next visit.
-  const STORE_KEY = 'pyne-wild-filters-v2';
+  // value would silently hide every bit-exact row on the next visit. v3 adds the market.
+  const STORE_KEY = 'pyne-wild-filters-v3';
 
   function saveState() {
     try {
@@ -291,6 +300,7 @@
         STORE_KEY,
         JSON.stringify({
           kind: activeKind,
+          market: activeMarket,
           tiers: [...activeTiers],
           query,
           sortKey,
@@ -312,6 +322,8 @@
     if (!saved || typeof saved !== 'object') return;
 
     if (ALL_KINDS.includes(saved.kind)) activeKind = saved.kind;
+    // A market the corpus no longer has a test on would leave the table empty.
+    if (ALL_MARKETS.includes(saved.market)) activeMarket = saved.market;
 
     if (Array.isArray(saved.tiers)) {
       const tiers = saved.tiers.filter((t) => ALL_TIERS.includes(t));
@@ -333,6 +345,9 @@
   function syncControls() {
     document.querySelectorAll('#filter-kind .filter-btn').forEach((b) => {
       b.classList.toggle('active', b.dataset.kind === activeKind);
+    });
+    marketButtons.forEach((b) => {
+      b.classList.toggle('active', b.dataset.market === activeMarket);
     });
     document.querySelectorAll('#filter-level .chip').forEach((c) => {
       c.classList.toggle('active', activeTiers.has(c.dataset.level));
@@ -375,8 +390,8 @@
   }
 
   function compare(a, b) {
-    const va = sortValue(a, sortKey);
-    const vb = sortValue(b, sortKey);
+    const va = sortValue(view(a), sortKey);
+    const vb = sortValue(view(b), sortKey);
     const na = va == null;
     const nb = vb == null;
     if (na && nb) return 0;
@@ -391,7 +406,8 @@
     const q = query.trim().toLowerCase();
     const list = D.scripts.filter((s) => {
       if (activeKind !== 'all' && s.kind !== activeKind) return false;
-      if (!activeTiers.has(chipTier(s))) return false;
+      if (activeMarket !== 'all' && !s.tests.some((t) => t.market === activeMarket)) return false;
+      if (!activeTiers.has(chipTier(view(s)))) return false;
       if (q && !(s.name.toLowerCase().includes(q) || s.author.toLowerCase().includes(q))) return false;
       return true;
     });
@@ -446,9 +462,10 @@
     const prerendered = tbody.getAttribute('data-prerendered-page');
     const canAdopt =
       firstRender && prerendered != null && Number(prerendered) === page &&
-      !sortKey && !query && activeKind === 'all' && activeTiers.size === ALL_TIERS.length;
+      !sortKey && !query && activeKind === 'all' && activeMarket === 'all' &&
+      activeTiers.size === ALL_TIERS.length;
     if (!canAdopt) {
-      tbody.innerHTML = slice.map(renderRow).join('');
+      tbody.innerHTML = slice.map((s) => renderRow(s, marketPick())).join('');
     }
     tbody.removeAttribute('data-prerendered-page');
     firstRender = false;
@@ -505,6 +522,13 @@
   // The caret <button> handles keyboard activation natively; its click bubbles here.
   tbody.addEventListener('click', (ev) => {
     if (ev.target.closest('a')) return; // let links inside the details work
+    const tab = ev.target.closest('.test-tab');
+    if (tab) {
+      tab.closest('.detail-inner').querySelectorAll('.test-tab, .test-panel').forEach((el) => {
+        el.classList.toggle('active', el.dataset.test === tab.dataset.test);
+      });
+      return;
+    }
     const row = ev.target.closest('.script-row');
     if (row) toggleRow(row);
   });
@@ -543,6 +567,26 @@
       page = 1;
       saveState();
       renderTable();
+    });
+  });
+
+  function setMarket(key) {
+    activeMarket = key;
+    page = 1;
+    syncControls();
+    saveState();
+    renderTable();
+  }
+
+  marketButtons.forEach((btn) => {
+    btn.addEventListener('click', () => setMarket(btn.dataset.market));
+  });
+
+  // A market name in the Markets tested card narrows the table to it.
+  document.querySelectorAll('.mt-market').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      setMarket(btn.dataset.market);
+      $('#scripts').scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
 

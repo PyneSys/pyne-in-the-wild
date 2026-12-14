@@ -328,7 +328,7 @@
       );
     }
 
-    function detailBody(s) {
+    function detailBody(s, withSource = true) {
       let html = '';
       if (s.level === 'failed') {
         html += `<p class="sc-fail">${esc(s.fail_reason)}</p>`;
@@ -508,17 +508,6 @@
         });
       }
 
-      // "Version" alone is ambiguous now that two of them matter: the Pine language
-      // the script is written in, and the author's own revision number.
-      const src = [];
-      if (s.pine_version != null) {
-        src.push(['Pine version', s.pine_version >= 6
-          ? `v${s.pine_version}`
-          : `v${s.pine_version}, converted to v6 by PyneComp`, '']);
-      }
-      src.push(['Script revision', `v${esc(s.version)}`, '']);
-      src.push(['License', s.license && s.license !== 'none' ? esc(s.license) : 'unspecified', '']);
-
       // Inputs measured instead of the script's defaults: at its defaults the script
       // places no orders, so both engines ran it with these settings changed.
       const settings = Object.entries(s.inputs || {}).map(([title, value]) =>
@@ -534,8 +523,27 @@
           `<p class="detail-note">Measured with these inputs instead of the script's ` +
           `defaults, on TradingView and PyneCore alike.</p></div>`);
       }
+      if (withSource) cols.push(sourceBlock(s));
+
+      return html + `<div class="detail-cols">${cols.join('')}</div>`;
+    }
+
+    // What belongs to the script, not to one of its tests: the source it was
+    // compiled from and where to find it.
+    function sourceBlock(s) {
+      // "Version" alone is ambiguous now that two of them matter: the Pine language
+      // the script is written in, and the author's own revision number.
+      const src = [];
+      if (s.pine_version != null) {
+        src.push(['Pine version', s.pine_version >= 6
+          ? `v${s.pine_version}`
+          : `v${s.pine_version}, converted to v6 by PyneComp`, '']);
+      }
+      src.push(['Script revision', `v${esc(s.version)}`, '']);
+      src.push(['License', s.license && s.license !== 'none' ? esc(s.license) : 'unspecified', '']);
+
       const tvUrl = tvScriptUrl(s.tv_url);
-      cols.push(
+      return (
         `<div class="detail-block"><h4>Source</h4>${facts(src)}` +
         `<p class="detail-sha"><span class="sha-label">SHA-256</span><code>${esc(s.sha256)}</code></p>` +
         (tvUrl
@@ -546,11 +554,63 @@
           `Permalink: ${esc(s.name)}</a>` +
         `</div>`
       );
-
-      return html + `<div class="detail-cols">${cols.join('')}</div>`;
     }
 
-    function renderRow(s) {
+    // A script entry carries its identity and a list of tests, one per symbol and
+    // timeframe it was measured on. Its row speaks for all of them, so it shows the
+    // weakest one, figures and all: a script is only as verified as its worst
+    // test. `pick` narrows that to the tests of the market the table is filtered to.
+    const LEVEL_WORST = ['verified', 'repaint', 'tv_bug', 'data_limited', 'runs', 'divergent', 'failed'];
+    const FIDELITY_WORST = ['exact', 'libm', 'band'];
+    const weakness = (t) => [
+      LEVEL_WORST.indexOf(t.level),
+      -(t.plot && t.plot.match_pct != null ? t.plot.match_pct : 1),
+      -(t.trades && t.trades.trade_match_pct != null ? t.trades.trade_match_pct : 1),
+      FIDELITY_WORST.indexOf(t.fidelity),
+    ];
+    const weaker = (a, b) => {
+      const wa = weakness(a);
+      const wb = weakness(b);
+      for (let i = 0; i < wa.length; i++) if (wa[i] !== wb[i]) return wb[i] > wa[i] ? b : a;
+      return a;
+    };
+    const testView = (s, t) => ({ ...s, ...t });
+    function rowView(s, pick) {
+      const all = s.tests || [];
+      const tests = typeof pick === 'function' ? all.filter(pick) : all;
+      return tests.length ? testView(s, tests.reduce(weaker)) : s;
+    }
+
+    const shortSymbol = (symbol) => String(symbol == null ? '' : symbol).split(':').pop();
+    const testChip = (t, dim) =>
+      `<span class="test-chip tc-${t.level}${dim ? ' tc-dim' : ''}"` +
+      ` title="${esc(t.symbol)}, ${esc(tfText(t.timeframe))}: ${badge[t.level][1]}">` +
+      `${esc(shortSymbol(t.symbol))}<span class="tc-tf">${esc(tfText(t.timeframe))}</span></span>`;
+    const testsCell = (s, pick) =>
+      `<div class="test-chips">` +
+      (s.tests || []).map((t) => testChip(t, typeof pick === 'function' && !pick(t))).join('') +
+      `</div>`;
+
+    // The detail panel of a table row. One test: its accuracy, run and data window
+    // next to the source. Several: one tab per test, the source once below them.
+    function detailFor(s) {
+      const tests = s.tests || [];
+      if (tests.length < 2) return detailBody(tests.length ? testView(s, tests[0]) : s);
+      return (
+        `<div class="test-tabs" role="tablist">` +
+        tests.map((t, i) =>
+          `<button type="button" role="tab" class="test-tab${i ? '' : ' active'}" data-test="${i}">` +
+          `${testChip(t, false)}</button>`).join('') +
+        `</div>` +
+        tests.map((t, i) =>
+          `<div class="test-panel${i ? '' : ' active'}" data-test="${i}">` +
+          `${detailBody(testView(s, t), false)}</div>`).join('') +
+        `<div class="detail-cols detail-shared">${sourceBlock(s)}</div>`
+      );
+    }
+
+    function renderRow(full, pick) {
+      const s = rowView(full, pick);
       const pm = plotMatch(s);
       const tm = tradeMatch(s);
       const lic = s.license && s.license !== 'none' ? ` &middot; ${esc(s.license)}` : '';
@@ -566,6 +626,7 @@
             `</span>` +
           `</td>` +
           `<td class="th-center"><span class="kind-chip kind-${s.kind}" title="${kindDesc[s.kind]}">${kindShort[s.kind]}</span>${pineVersionChip(s)}</td>` +
+          `<td class="cell-tests">${testsCell(full, pick)}</td>` +
           `<td class="th-center">${statusCell(s)}</td>` +
           `<td class="th-num">${matchCell(pm, plotCountSub(s))}</td>` +
           `<td class="th-num">${matchCell(tm, tradesCountSub(s))}</td>` +
@@ -573,7 +634,7 @@
           `<td class="th-num">${bars}</td>` +
           `<td class="th-caret"><button type="button" class="caret-btn" aria-expanded="false" aria-label="Show details"><span class="caret" aria-hidden="true">&#9662;</span></button></td>` +
         `</tr>` +
-        `<tr class="detail-row"><td colspan="8"><div class="detail-inner">${detailBody(s)}</div></td></tr>`
+        `<tr class="detail-row"><td colspan="9"><div class="detail-inner">${detailFor(full)}</div></td></tr>`
       );
     }
 
@@ -594,7 +655,7 @@
     return {
       PAGE_SIZE: 25, fmt, pct, esc, plotMatch, tradeMatch, renderRow, pageNumbers,
       statusCell, detailBody, pineVersionChip, kindDesc, statusDesc, scriptSlug, scriptUrl,
-      isTvScriptUrl, tfText,
+      isTvScriptUrl, tfText, rowView, testView, testChip, sourceBlock,
     };
   }
 

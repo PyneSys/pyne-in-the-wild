@@ -9,6 +9,13 @@ run on published, open-source TradingView Pine scripts.
   records the name, author, TradingView link, detected license, Pine version, kind
   (indicator or strategy), and the **SHA-256 hash** of the exact source that was
   fetched. This is the only script-derived artifact committed to this repo.
+- **`corpus/markets.csv`**: the symbols the corpus is measured on, each with its market
+  (crypto, forex, stocks, indices). The list is closed: a script is tested on one of
+  these symbols, and the report shows a market once a test runs on it.
+- **`corpus/tests.csv`**: the scripts that are measured on a second chart as well, one
+  row per additional test (script id, symbol, timeframe, changed inputs if any). Their
+  results are in `results/tests.csv`, in the columns of `results/results.csv`. The
+  report shows a script by the weakest of its tests.
 
 The Pine sources are **not redistributed**. They are downloaded into local,
 gitignored folders and used only to run PyneComp and PyneCore for the measurement.

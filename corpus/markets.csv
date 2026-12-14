@@ -1,0 +1,15 @@
+symbol,market
+BINANCE:BTCUSDT,crypto
+BINANCE:ETHUSDT,crypto
+BINANCE:DOGEUSDT,crypto
+BINANCE:LTCUSDT,crypto
+BITSTAMP:BTCUSD,crypto
+CRYPTO:BTCUSD,crypto
+BYBIT:WIFUSDT.P,crypto
+CAPITALCOM:EURUSD,forex
+AMEX:SPY,stocks
+NASDAQ:AAPL,stocks
+NSE:RELIANCE,stocks
+SP:SPX,indices
+NSE:NIFTY,indices
+NSE:NIFTY1!,indices

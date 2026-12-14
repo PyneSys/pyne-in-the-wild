@@ -973,10 +973,11 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.86em; }
 }
 #filter-kind  { grid-column: 1; grid-row: 1; justify-self: start; }
 #search-box   { grid-column: 2; grid-row: 1; justify-self: end; }
+#filter-market { grid-column: 1; grid-row: 2; justify-self: start; }
 #filter-level { grid-column: 2; grid-row: 2; justify-content: flex-end; }
 #filter-bar .grid-count {
   grid-column: 1;
-  grid-row: 2;
+  grid-row: 3;
   justify-self: start;
   align-self: center;
   margin: 0;
@@ -1056,10 +1057,12 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.86em; }
   .filter-bar { grid-template-columns: 1fr; }
   #filter-kind,
   #search-box,
+  #filter-market,
   #filter-level { grid-column: 1; justify-self: stretch; }
   #search-box { grid-row: 2; }
-  #filter-level { grid-row: 3; justify-content: flex-start; }
-  #filter-bar .grid-count { grid-column: 1; grid-row: 4; }
+  #filter-market { grid-row: 3; }
+  #filter-level { grid-row: 4; justify-content: flex-start; }
+  #filter-bar .grid-count { grid-column: 1; grid-row: 5; }
 }
 
 .grid-empty {
@@ -1803,10 +1806,10 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
 }
 
 /* Hide lower-priority columns on narrow screens (still in the detail row).
-   Columns: 1 name · 2 type · 3 status · 4 plots · 5 trade match/trades
-            6 net · 7 bars · 8 caret */
+   Columns: 1 name · 2 type · 3 tested on · 4 status · 5 plots
+            6 trade match/trades · 7 net · 8 bars · 9 caret */
 @media (max-width: 860px) {
-  .script-table thead th:nth-child(7), .script-table tbody td:nth-child(7) { display: none; }
+  .script-table thead th:nth-child(8), .script-table tbody td:nth-child(8) { display: none; }
 }
 
 @media (max-width: 640px) {
@@ -1847,8 +1850,8 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
   .footer-main { flex-direction: column; align-items: flex-start; }
   .footer-section { margin-right: 2rem; }
 
-  .script-table thead th:nth-child(6), .script-table tbody td:nth-child(6),
-  .script-table thead th:nth-child(7), .script-table tbody td:nth-child(7) { display: none; }
+  .script-table thead th:nth-child(7), .script-table tbody td:nth-child(7),
+  .script-table thead th:nth-child(8), .script-table tbody td:nth-child(8) { display: none; }
   .script-table thead th, .script-table tbody td { padding: 0.6rem 0.6rem; }
   .cell-name { min-width: 160px; }
   .detail-inner { padding: 1rem; }
@@ -1883,3 +1886,113 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
 @media (prefers-reduced-motion: reduce) {
   .hero-flow button { transition: none; }
 }
+
+/* ---------- markets and tests ---------- */
+
+/* Under the headline figures: how many tests ran on which market. */
+.snapshot-markets {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem 0.6rem;
+  margin: 0;
+  font-size: 0.88rem;
+  color: #60666a;
+}
+.sm-label { text-transform: uppercase; letter-spacing: 0.045em; font-size: 0.8rem; margin-right: 0.3rem; }
+.sm-pill {
+  display: inline-flex;
+  gap: 0.4rem;
+  padding: 0.28rem 0.75rem;
+  border: 1px solid rgba(76, 175, 80, 0.3);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--text);
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+.sm-pill strong { color: var(--primary-dark); font-weight: 600; }
+.sm-pill:hover { border-color: var(--primary); }
+
+/* The Markets tested card reuses the version table; these are its own columns. */
+.market-table .mt-market {
+  border: 0;
+  padding: 0;
+  background: none;
+  font: inherit;
+  font-weight: 600;
+  color: var(--primary-dark);
+  cursor: pointer;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+.market-table th.mt-share, .market-table td.mt-share { text-align: left; min-width: 150px; }
+.mt-share-in { display: flex; align-items: center; gap: 0.5rem; }
+.mt-bar { flex: 1; height: 8px; border-radius: 4px; background: var(--light); overflow: hidden; }
+.mt-bar i { display: block; min-width: 3px; height: 100%; border-radius: 4px; background: var(--primary); }
+.mt-pct { min-width: 2.9rem; text-align: right; color: var(--text-light); font-size: 0.82rem; }
+.market-table th.mt-symbols, .market-table td.mt-symbols { text-align: left; white-space: normal; }
+.mt-symbol {
+  display: inline-block;
+  margin: 0.1rem 0.7rem 0.1rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  white-space: nowrap;
+}
+.mt-symbol em { font-style: normal; color: var(--text-light); }
+
+#filter-market .filter-btn { font-size: 0.82rem; font-weight: 600; padding: 0.35rem 0.8rem; }
+.fb-count { font-weight: 400; opacity: 0.7; margin-left: 0.15rem; }
+
+/* One chip per test of a script, coloured by that test's own result. */
+.test-chips { display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; }
+.test-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  padding: 0.16rem 0.45rem;
+  border: 1px solid;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+}
+.tc-tf { font-weight: 400; opacity: 0.75; }
+.tc-verified { color: var(--primary-dark); border-color: rgba(76, 175, 80, 0.45); background: rgba(76, 175, 80, 0.08); }
+.tc-divergent { color: #b06f00; border-color: rgba(232, 131, 12, 0.45); background: rgba(232, 131, 12, 0.08); }
+.tc-repaint { color: #5b35d6; border-color: rgba(124, 77, 255, 0.4); background: rgba(124, 77, 255, 0.07); }
+.tc-data_limited { color: #475569; border-color: rgba(100, 116, 139, 0.4); background: rgba(100, 116, 139, 0.08); }
+.tc-tv_bug { color: #9D174D; border-color: rgba(194, 24, 91, 0.4); background: rgba(194, 24, 91, 0.07); }
+.tc-runs { color: #1565C0; border-color: rgba(33, 150, 243, 0.4); background: rgba(33, 150, 243, 0.07); }
+.tc-failed { color: #c62828; border-color: rgba(242, 53, 72, 0.4); background: rgba(242, 53, 72, 0.06); }
+/* A test outside the market the table is filtered to. */
+.tc-dim { opacity: 0.35; }
+
+/* A script measured on several charts: one tab per test in its detail panel. */
+.test-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.1rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid rgba(100, 116, 139, 0.2);
+}
+.test-tab {
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 0.3rem;
+  background: none;
+  cursor: pointer;
+}
+.test-tab .test-chip { font-size: 0.76rem; padding: 0.3rem 0.65rem; }
+.test-tab.active { border-color: var(--dark); background: #fff; }
+.test-panel { display: none; }
+.test-panel.active { display: block; }
+.detail-shared { margin-top: 1.2rem; }
+
+/* The same tests on a script's own page, where nothing switches tabs. */
+.script-test { margin-top: 1.6rem; }
+.script-test-title { margin: 0 0 0.9rem; }
+.script-test-title .test-chip { font-size: 0.8rem; padding: 0.3rem 0.7rem; }
