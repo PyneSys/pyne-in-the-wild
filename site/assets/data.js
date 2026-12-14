@@ -20,8 +20,8 @@ window.WILD_DATA = {
       "compared": 1328
     },
     "band_scripts": [],
-    "bars_compared": 253625024,
-    "bars_exact": 253625024,
+    "bars_compared": 253624158,
+    "bars_exact": 253624158,
     "bars_exact_rate": 1.0,
     "max_rel": 0.0,
     "ulp_limit": 64
@@ -46,10 +46,10 @@ window.WILD_DATA = {
     "trade_outputs": 709,
     "average_match_rate": 0.9999962088235294,
     "average_match_count": 2040,
-    "trades_compared": 690874,
+    "trades_compared": 690880,
     "sub_tick_excluded_trades": 0,
     "sub_tick_excluded_scripts": 0,
-    "bars_run": 46619370,
+    "bars_run": 46619250,
     "verified": 1437,
     "divergent": 0,
     "repaint": 63,
@@ -74,7 +74,7 @@ window.WILD_DATA = {
     "trade_timing_verified": 709,
     "verified": 709,
     "verified_no_trades": 0,
-    "trades_compared": 639376,
+    "trades_compared": 639382,
     "entry_match_median": 1.0,
     "entry_match_mean": 1.0,
     "exit_match_median": 1.0,
@@ -37618,37 +37618,37 @@ window.WILD_DATA = {
       "sha256": "d1527eaf3d23a5b18fb93d8f0f6b7a2a62f30816c3cd1658d9f35be4b582169f",
       "status": "ok",
       "level": "verified",
-      "bars": 20327,
-      "run_sec": 6.073,
-      "ms_per_bar": 0.2987,
-      "compared_at": "2026-12-03",
+      "bars": 20207,
+      "run_sec": 6.924,
+      "ms_per_bar": 0.3426,
+      "compared_at": "2026-12-14",
       "data": {
         "symbol": "AMEX:SPY",
         "timeframe": "5",
-        "from": "2025-11-17T14:30:00+00:00",
-        "to": "2026-12-02T20:50:00+00:00",
-        "bars": 20327,
+        "from": "2025-12-01T14:30:00+00:00",
+        "to": "2026-12-11T20:50:00+00:00",
+        "bars": 20207,
         "security": [
           {
             "symbol": "AMEX:SPY",
             "timeframe": "1D",
             "from": "1993-01-29T14:30:00+00:00",
-            "to": "2026-12-02T14:30:00+00:00",
-            "bars": 8519
+            "to": "2026-12-11T14:30:00+00:00",
+            "bars": 8526
           },
           {
             "symbol": "VIX",
             "timeframe": "5",
-            "from": "2026-05-26T13:30:00+00:00",
-            "to": "2026-12-02T20:50:00+00:00",
-            "bars": 10326
+            "from": "2026-06-08T13:30:00+00:00",
+            "to": "2026-12-11T20:50:00+00:00",
+            "bars": 10170
           },
           {
             "symbol": "USI:TICK",
             "timeframe": "5",
-            "from": "2025-11-17T14:30:00+00:00",
-            "to": "2026-12-02T20:50:00+00:00",
-            "bars": 20327
+            "from": "2025-12-01T14:30:00+00:00",
+            "to": "2026-12-11T20:50:00+00:00",
+            "bars": 20209
           }
         ]
       },
@@ -37657,7 +37657,7 @@ window.WILD_DATA = {
         "match_pct": 1.0,
         "worst_col": "",
         "pearson_min": 1.0,
-        "bars_numeric": 146491,
+        "bars_numeric": 145625,
         "num_match_pct": 1.0,
         "na_struct_mismatch": 0,
         "exact_pct": 1.0,
@@ -37666,14 +37666,14 @@ window.WILD_DATA = {
       },
       "fidelity": "exact",
       "trades": {
-        "tv": 14,
-        "pc": 14,
+        "tv": 20,
+        "pc": 20,
         "trade_match_pct": 1.0,
         "entry_match_pct": 1.0,
         "exit_match_pct": 1.0,
         "extra_entries": 0,
-        "tv_net_profit": -1786.75,
-        "pc_net_profit": -1786.75,
+        "tv_net_profit": -1776.25,
+        "pc_net_profit": -1776.25,
         "net_profit_match": true
       }
     },

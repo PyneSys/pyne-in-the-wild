@@ -154,8 +154,8 @@
       "compared": 1328
     },
     "band_scripts": [],
-    "bars_compared": 253625024,
-    "bars_exact": 253625024,
+    "bars_compared": 253624158,
+    "bars_exact": 253624158,
     "bars_exact_rate": 1.0,
     "max_rel": 0.0,
     "ulp_limit": 64
