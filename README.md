@@ -15,7 +15,9 @@ run on published, open-source TradingView Pine scripts.
 - **`corpus/tests.csv`**: the scripts that are measured on a second chart as well, one
   row per additional test (script id, symbol, timeframe, changed inputs if any). Their
   results are in `results/tests.csv`, in the columns of `results/results.csv`. The
-  report shows a script by the weakest of its tests.
+  report shows a script by the weakest of its tests. A script with nothing to measure
+  on a chart (it does not run there, or places no trade) is not tested on it; once that
+  happens, `corpus/tests_dropped.csv` lists the attempt with the reason.
 
 The Pine sources are **not redistributed**. They are downloaded into local,
 gitignored folders and used only to run PyneComp and PyneCore for the measurement.
