@@ -51,6 +51,39 @@
   const R = window.WildRender.create(D);
   const { PAGE_SIZE, fmt, pct, plotMatch, tradeMatch, renderRow, pageNumbers, rowView } = R;
 
+  const marketCard = $('#markets');
+  if (marketCard && D.markets?.length) {
+    const colors = {
+      crypto: '#43a047',
+      forex: '#2979bd',
+      stocks: '#d88a19',
+      indices: '#8255b5',
+    };
+    const total = D.markets.reduce((sum, market) => sum + market.tests, 0);
+    if (total > 0) {
+      let end = 0;
+      const stops = D.markets.map((market) => {
+        const color = colors[market.key] ?? '#64748b';
+        const start = end;
+        end += market.tests;
+        const button = marketCard.querySelector(`.mt-market[data-market="${market.key}"]`);
+        button?.style.setProperty('--market-color', color);
+        return `${color} ${100 * start / total}% ${100 * end / total}%`;
+      });
+      const donut = document.createElement('div');
+      donut.className = 'market-donut';
+      donut.setAttribute('aria-hidden', 'true');
+      donut.style.background = `conic-gradient(${stops.join(', ')})`;
+      const label = document.createElement('div');
+      label.className = 'market-donut-label';
+      const count = document.createElement('strong');
+      count.textContent = fmt(total);
+      label.append(count, ' tests');
+      donut.append(label);
+      marketCard.prepend(donut);
+    }
+  }
+
   /* ---------- snapshot counters ---------- */
 
   // Fidelity percentages are floored, never rounded up to a cleaner claim than

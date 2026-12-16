@@ -1929,6 +1929,38 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
 .sm-pill:hover { border-color: var(--primary); }
 
 /* The Markets tested card reuses the version table; these are its own columns. */
+.market-donut {
+  float: right;
+  display: grid;
+  place-items: center;
+  width: 7rem;
+  aspect-ratio: 1;
+  margin: 0 0 0.8rem 1rem;
+  border-radius: 50%;
+}
+.market-donut-label {
+  display: grid;
+  place-content: center;
+  width: 74%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--text-light);
+  font-size: 0.75rem;
+  text-align: center;
+}
+.market-donut-label strong { color: var(--dark); font-size: 1.15rem; }
+#markets .version-table-wrap { clear: both; }
+.mt-market[style]::before {
+  content: "";
+  display: inline-block;
+  width: 0.55rem;
+  aspect-ratio: 1;
+  margin-right: 0.4rem;
+  border-radius: 50%;
+  background: var(--market-color);
+  vertical-align: 0.05em;
+}
 .market-table .mt-market {
   border: 0;
   padding: 0;
@@ -1940,7 +1972,8 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
   text-decoration: underline dotted;
   text-underline-offset: 3px;
 }
-.market-table th.mt-share, .market-table td.mt-share { text-align: left; min-width: 150px; }
+.market-table th.mt-share, .market-table td.mt-share { text-align: left; }
+.market-donut ~ .version-table-wrap .mt-bar { display: none; }
 .mt-share-in { display: flex; align-items: center; gap: 0.5rem; }
 .mt-bar { flex: 1; height: 8px; border-radius: 4px; background: var(--light); overflow: hidden; }
 .mt-bar i { display: block; min-width: 3px; height: 100%; border-radius: 4px; background: var(--primary); }
