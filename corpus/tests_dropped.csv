@@ -1,3 +1,4 @@
 id,symbol,timeframe,reason,dropped_at
 PUB;mR2vfyGjUvIZ1uT6uiAC33hOFzqsZG1B,CAPITALCOM:EURUSD,30,"No trades for either TradingView or PyneCore on CAPITALCOM:EURUSD@30 (likely needs another symbol, timeframe, or date range)",2026-12-16
 PUB;3f3d9ba4bd5644f9a3f3d0d68326e736,CAPITALCOM:EURUSD,30,"No trades for either TradingView or PyneCore on CAPITALCOM:EURUSD@30 (likely needs another symbol, timeframe, or date range)",2026-12-16
+PUB;d5bae42788524306ae698f5d8f9a66f1,CAPITALCOM:EURUSD,30,"No trades for either TradingView or PyneCore on CAPITALCOM:EURUSD@30 (likely needs another symbol, timeframe, or date range)",2026-12-17
