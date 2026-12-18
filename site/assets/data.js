@@ -11,7 +11,7 @@ window.WILD_DATA = {
       "verified": 1412,
       "divergent": 0,
       "held_out": 73,
-      "share": "82.5%",
+      "share": "81.6%",
       "symbols": [
         {
           "symbol": "BINANCE:BTCUSDT",
@@ -46,16 +46,16 @@ window.WILD_DATA = {
     {
       "key": "forex",
       "label": "Forex",
-      "tests": 300,
-      "scripts": 300,
-      "verified": 294,
+      "tests": 320,
+      "scripts": 320,
+      "verified": 312,
       "divergent": 0,
-      "held_out": 6,
-      "share": "16.7%",
+      "held_out": 8,
+      "share": "17.6%",
       "symbols": [
         {
           "symbol": "CAPITALCOM:EURUSD",
-          "tests": 300
+          "tests": 320
         }
       ]
     },
@@ -108,7 +108,7 @@ window.WILD_DATA = {
       ]
     }
   ],
-  "tests_total": 1799,
+  "tests_total": 1819,
   "changed_input_scripts": 38,
   "verification_threshold": 0.99,
   "tolerances": {
@@ -126,8 +126,8 @@ window.WILD_DATA = {
       "compared": 1328
     },
     "band_scripts": [],
-    "bars_compared": 290261225,
-    "bars_exact": 290261225,
+    "bars_compared": 293656447,
+    "bars_exact": 293656447,
     "bars_exact_rate": 1.0,
     "max_rel": 0.0,
     "ulp_limit": 64
@@ -145,17 +145,17 @@ window.WILD_DATA = {
     "run_rate": 1.0,
     "run_success_rate": 1.0,
     "measurable_scripts": 1502,
-    "tv_comparable": 2441,
-    "tv_fidelity_verified": 2441,
+    "tv_comparable": 2468,
+    "tv_fidelity_verified": 2468,
     "tv_fidelity_rate": 1.0,
-    "plot_outputs": 1591,
-    "trade_outputs": 850,
-    "average_match_rate": 0.9999968316263828,
-    "average_match_count": 2441,
-    "trades_compared": 790491,
+    "plot_outputs": 1608,
+    "trade_outputs": 860,
+    "average_match_rate": 0.9999968662884928,
+    "average_match_count": 2468,
+    "trades_compared": 797373,
     "sub_tick_excluded_trades": 0,
     "sub_tick_excluded_scripts": 0,
-    "bars_run": 53618679,
+    "bars_run": 54107898,
     "verified": 1437,
     "divergent": 0,
     "repaint": 63,
@@ -180,7 +180,7 @@ window.WILD_DATA = {
     "trade_timing_verified": 709,
     "verified": 709,
     "verified_no_trades": 0,
-    "trades_compared": 738993,
+    "trades_compared": 745875,
     "entry_match_median": 1.0,
     "entry_match_mean": 1.0,
     "exit_match_median": 1.0,
@@ -13695,6 +13695,37 @@ window.WILD_DATA = {
             "max_abs": 0.0,
             "max_rel": 0.0
           }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 1.946,
+          "ms_per_bar": 0.0796,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461
+          },
+          "plot": {
+            "cols": 5,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 122300,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
         }
       ]
     },
@@ -13726,6 +13757,24 @@ window.WILD_DATA = {
             "from": "2025-01-01T00:00:00+00:00",
             "to": "2026-08-19T11:30:00+00:00",
             "bars": 28584
+          }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "runs",
+          "bars": 24461,
+          "run_sec": 1.124,
+          "ms_per_bar": null,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461
           }
         }
       ]
@@ -13791,6 +13840,56 @@ window.WILD_DATA = {
             "max_abs": 0.0,
             "max_rel": 0.0
           }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "transcendentals": [
+            "pow"
+          ],
+          "bars": 24461,
+          "run_sec": 2.482,
+          "ms_per_bar": 0.1015,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461,
+            "security": [
+              {
+                "symbol": "BITFINEX:BTCUSDSHORTS",
+                "timeframe": "30",
+                "from": "2025-01-01T22:00:00+00:00",
+                "to": "2026-12-18T12:00:00+00:00",
+                "bars": 24437
+              },
+              {
+                "symbol": "BITFINEX:BTCUSDLONGS",
+                "timeframe": "30",
+                "from": "2025-01-01T22:00:00+00:00",
+                "to": "2026-12-18T12:00:00+00:00",
+                "bars": 24437
+              }
+            ]
+          },
+          "plot": {
+            "cols": 2,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 48920,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
         }
       ]
     },
@@ -13830,6 +13929,37 @@ window.WILD_DATA = {
             "worst_col": "",
             "pearson_min": 1.0,
             "bars_numeric": 68304,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 1.557,
+          "ms_per_bar": 0.0637,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461
+          },
+          "plot": {
+            "cols": 6,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 49811,
             "num_match_pct": 1.0,
             "na_struct_mismatch": 0,
             "exact_pct": 1.0,
@@ -13887,6 +14017,43 @@ window.WILD_DATA = {
             "max_abs": 0.0,
             "max_rel": 0.0
           }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "transcendentals": [
+            "asin",
+            "exp",
+            "log",
+            "pow"
+          ],
+          "bars": 24462,
+          "run_sec": 3.522,
+          "ms_per_bar": 0.144,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:30:00+00:00",
+            "bars": 24462
+          },
+          "plot": {
+            "cols": 7,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 98480,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
         }
       ]
     },
@@ -13926,6 +14093,37 @@ window.WILD_DATA = {
             "worst_col": "",
             "pearson_min": 1.0,
             "bars_numeric": 657058,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 1.601,
+          "ms_per_bar": 0.0655,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461
+          },
+          "plot": {
+            "cols": 23,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 562252,
             "num_match_pct": 1.0,
             "na_struct_mismatch": 0,
             "exact_pct": 1.0,
@@ -14008,6 +14206,68 @@ window.WILD_DATA = {
             "max_rel": 0.0
           },
           "lookahead_checked": true
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 7.625,
+          "ms_per_bar": 0.3117,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461,
+            "security": [
+              {
+                "symbol": "CAPITALCOM:EURUSD",
+                "timeframe": "1D",
+                "from": "2016-01-03T22:00:00+00:00",
+                "to": "2026-12-17T22:00:00+00:00",
+                "bars": 2848
+              },
+              {
+                "symbol": "CAPITALCOM:EURUSD",
+                "timeframe": "1W",
+                "from": "2016-01-03T22:00:00+00:00",
+                "to": "2026-12-13T22:00:00+00:00",
+                "bars": 572
+              },
+              {
+                "symbol": "CAPITALCOM:EURUSD",
+                "timeframe": "1M",
+                "from": "2015-12-31T22:00:00+00:00",
+                "to": "2026-11-30T22:00:00+00:00",
+                "bars": 132
+              },
+              {
+                "symbol": "CAPITALCOM:EURUSD",
+                "timeframe": "12M",
+                "from": "2015-12-31T22:00:00+00:00",
+                "to": "2025-12-31T22:00:00+00:00",
+                "bars": 11
+              }
+            ]
+          },
+          "plot": {
+            "cols": 5,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 97840,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "lookahead_checked": true
         }
       ]
     },
@@ -14053,6 +14313,37 @@ window.WILD_DATA = {
             "max_abs": 0.0,
             "max_rel": 0.0
           }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 2.79,
+          "ms_per_bar": 0.1141,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461
+          },
+          "plot": {
+            "cols": 8,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 100066,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
         }
       ]
     },
@@ -14092,6 +14383,37 @@ window.WILD_DATA = {
             "worst_col": "",
             "pearson_min": 1.0,
             "bars_numeric": 403806,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 1.919,
+          "ms_per_bar": 0.0785,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461
+          },
+          "plot": {
+            "cols": 12,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 293226,
             "num_match_pct": 1.0,
             "na_struct_mismatch": 0,
             "exact_pct": 1.0,
@@ -14219,6 +14541,24 @@ window.WILD_DATA = {
             "from": "2025-01-01T00:00:00+00:00",
             "to": "2026-07-30T07:00:00+00:00",
             "bars": 27615
+          }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "runs",
+          "bars": 24462,
+          "run_sec": 1.143,
+          "ms_per_bar": 0.5713,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:30:00+00:00",
+            "bars": 24462
           }
         }
       ]
@@ -53407,6 +53747,48 @@ window.WILD_DATA = {
             "pc_net_profit": -1669.097412,
             "net_profit_match": true
           }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 6.47,
+          "ms_per_bar": 0.2645,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461
+          },
+          "plot": {
+            "cols": 9,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 122295,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 2,
+            "pc": 2,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": -118.369736,
+            "pc_net_profit": -118.369736,
+            "net_profit_match": true
+          }
         }
       ]
     },
@@ -53448,6 +53830,35 @@ window.WILD_DATA = {
             "extra_entries": 0,
             "tv_net_profit": 27350.300781,
             "pc_net_profit": 27350.300781,
+            "net_profit_match": true
+          }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "bars": 24460,
+          "run_sec": 1.445,
+          "ms_per_bar": 0.0591,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T11:30:00+00:00",
+            "bars": 24460
+          },
+          "trades": {
+            "tv": 758,
+            "pc": 758,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": 0.05307,
+            "pc_net_profit": 0.05307,
             "net_profit_match": true
           }
         }
@@ -53510,6 +53921,52 @@ window.WILD_DATA = {
             "pc_net_profit": -15432.909786,
             "net_profit_match": true
           }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "transcendentals": [
+            "pow"
+          ],
+          "bars": 24460,
+          "run_sec": 2.761,
+          "ms_per_bar": 0.1129,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T11:30:00+00:00",
+            "bars": 24460
+          },
+          "plot": {
+            "cols": 24,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 268469,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "lookahead_checked": true,
+          "trades": {
+            "tv": 3979,
+            "pc": 3979,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": 16415.695312,
+            "pc_net_profit": 16415.695312,
+            "net_profit_match": true
+          }
         }
       ]
     },
@@ -53564,6 +54021,48 @@ window.WILD_DATA = {
             "extra_entries": 0,
             "tv_net_profit": 4094.269531,
             "pc_net_profit": 4094.269531,
+            "net_profit_match": true
+          }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24460,
+          "run_sec": 2.89,
+          "ms_per_bar": 0.1182,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T11:30:00+00:00",
+            "bars": 24460
+          },
+          "plot": {
+            "cols": 30,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 708574,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 575,
+            "pc": 575,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": -4099.72168,
+            "pc_net_profit": -4099.72168,
             "net_profit_match": true
           }
         }
@@ -53624,6 +54123,52 @@ window.WILD_DATA = {
             "extra_entries": 0,
             "tv_net_profit": -67.507523,
             "pc_net_profit": -67.507523,
+            "net_profit_match": true
+          }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 2.283,
+          "ms_per_bar": 0.0933,
+          "compared_at": "2026-12-18",
+          "inputs": {
+            "Crossover Lower Band": "Long Open",
+            "Crossover Upper Band": "Long Close"
+          },
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461
+          },
+          "plot": {
+            "cols": 11,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 268809,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 300,
+            "pc": 300,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": -43.030483,
+            "pc_net_profit": -43.030483,
             "net_profit_match": true
           }
         }
@@ -53691,6 +54236,57 @@ window.WILD_DATA = {
             "pc_net_profit": -12868.446289,
             "net_profit_match": true
           }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 4.87,
+          "ms_per_bar": 0.1991,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461,
+            "security": [
+              {
+                "symbol": "CAPITALCOM:EURUSD",
+                "timeframe": "D",
+                "from": "2016-01-03T22:00:00+00:00",
+                "to": "2026-12-17T22:00:00+00:00",
+                "bars": 2848
+              }
+            ]
+          },
+          "plot": {
+            "cols": 12,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 185002,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 349,
+            "pc": 349,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": -0.00366,
+            "pc_net_profit": -0.00366,
+            "net_profit_match": true
+          }
         }
       ]
     },
@@ -53745,6 +54341,48 @@ window.WILD_DATA = {
             "extra_entries": 0,
             "tv_net_profit": -92619.65625,
             "pc_net_profit": -92619.65625,
+            "net_profit_match": true
+          }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 2.378,
+          "ms_per_bar": 0.0972,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461
+          },
+          "plot": {
+            "cols": 4,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 97780,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 589,
+            "pc": 589,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": -99999.976562,
+            "pc_net_profit": -99999.976562,
             "net_profit_match": true
           }
         }
@@ -53803,6 +54441,48 @@ window.WILD_DATA = {
             "pc_net_profit": 151958.296875,
             "net_profit_match": true
           }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 4.858,
+          "ms_per_bar": 0.1986,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461
+          },
+          "plot": {
+            "cols": 7,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 170908,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 64,
+            "pc": 64,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": -868.864807,
+            "pc_net_profit": -868.864807,
+            "net_profit_match": true
+          }
         }
       ]
     },
@@ -53857,6 +54537,48 @@ window.WILD_DATA = {
             "extra_entries": 0,
             "tv_net_profit": -1298.619263,
             "pc_net_profit": -1298.619263,
+            "net_profit_match": true
+          }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 1.597,
+          "ms_per_bar": 0.0653,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461
+          },
+          "plot": {
+            "cols": 2,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 48862,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 178,
+            "pc": 178,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": 478.731384,
+            "pc_net_profit": 478.731384,
             "net_profit_match": true
           }
         }
@@ -53929,6 +54651,64 @@ window.WILD_DATA = {
             "extra_entries": 0,
             "tv_net_profit": -884.676514,
             "pc_net_profit": -884.676514,
+            "net_profit_match": true
+          }
+        },
+        {
+          "symbol": "CAPITALCOM:EURUSD",
+          "timeframe": "30",
+          "market": "forex",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 24461,
+          "run_sec": 5.515,
+          "ms_per_bar": 0.2255,
+          "compared_at": "2026-12-18",
+          "data": {
+            "symbol": "CAPITALCOM:EURUSD",
+            "timeframe": "30",
+            "from": "2025-01-01T22:00:00+00:00",
+            "to": "2026-12-18T12:00:00+00:00",
+            "bars": 24461,
+            "security": [
+              {
+                "symbol": "CAPITALCOM:EURUSD",
+                "timeframe": "5",
+                "from": "2025-08-15T01:35:00+00:00",
+                "to": "2026-12-18T12:25:00+00:00",
+                "bars": 99993
+              },
+              {
+                "symbol": "CAPITALCOM:EURUSD",
+                "timeframe": "15",
+                "from": "2025-04-30T21:00:00+00:00",
+                "to": "2026-12-18T12:15:00+00:00",
+                "bars": 40759
+              }
+            ]
+          },
+          "plot": {
+            "cols": 7,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 151628,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 88,
+            "pc": 88,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": 78.618744,
+            "pc_net_profit": 78.618744,
             "net_profit_match": true
           }
         }
