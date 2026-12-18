@@ -254,6 +254,16 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.86em; }
   margin: 0 0 3.4rem;
   text-shadow: var(--hero-text-shadow);
 }
+.hero-deck a {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.18em;
+}
+.hero-deck a:hover {
+  color: var(--primary-light);
+  text-decoration: underline;
+}
 
 .hero-flow {
   display: flex;
@@ -1127,6 +1137,10 @@ a.page-btn { display: inline-flex; align-items: center; justify-content: center;
   margin: 0 0 1.1rem;
   color: var(--text-light);
   font-size: 0.96rem;
+}
+.scripts-cta .scripts-cta-oss {
+  margin: 1.1rem 0 0;
+  font-size: 0.88rem;
 }
 .scripts-cta-button {
   display: inline-flex;
