@@ -8,3 +8,4 @@ PUB;3COYsnkTpQxZDFEPN5yz3uw3FqhpwsNN,CAPITALCOM:EURUSD,30,TradingView runtime er
 PUB;dEplYFWGPqh3bRWyQKIEIzSQAfcm4HH5,CAPITALCOM:EURUSD,30,TradingView runtime error RE10026: Error on bar 10001: Bar index value of the `x1` argument (0.0) in `line.set_x***()` is too far from the current bar index. Try using `time` instead.,2026-12-18
 PUB;2e8194b9470b4aa392861343cf4f54cc,CAPITALCOM:EURUSD,30,"No trades for either TradingView or PyneCore on CAPITALCOM:EURUSD@30 (likely needs another symbol, timeframe, or date range)",2026-12-18
 PUB;c7e6c214534e4e8eab5d87bb64011b75,CAPITALCOM:EURUSD,30,"No trades for either TradingView or PyneCore on CAPITALCOM:EURUSD@30 (likely needs another symbol, timeframe, or date range)",2026-12-19
+PUB;a7xsrJkK2RpZFIR18wBX02FVlE3wpHW2,CAPITALCOM:EURUSD,30,"TradingView plan limit RE10110: The script takes too long to execute. The time limit is 40 seconds. To increase this limit, upgrade your plan.",2026-12-19

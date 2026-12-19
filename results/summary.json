@@ -11,7 +11,7 @@
     {
       "symbol": "CAPITALCOM:EURUSD",
       "timeframe": "30",
-      "scripts": 512
+      "scripts": 531
     },
     {
       "symbol": "BINANCE:BTCUSDT",
@@ -154,8 +154,8 @@
       "compared": 1328
     },
     "band_scripts": [],
-    "bars_compared": 319384519,
-    "bars_exact": 319384519,
+    "bars_compared": 321234643,
+    "bars_exact": 321234643,
     "bars_exact_rate": 1.0,
     "max_rel": 0.0,
     "ulp_limit": 64
@@ -173,13 +173,13 @@
   "compile_rate": 1.0,
   "run_rate": 1.0,
   "indicators": {
-    "n_with_plots_compared": 974,
+    "n_with_plots_compared": 983,
     "plot_match_pct": {
       "median": 1.0,
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 974,
+      "n": 983,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -188,7 +188,7 @@
       "mean": 0.0,
       "min": 0.0,
       "max": 0.0,
-      "n": 960,
+      "n": 969,
       "p25": 0.0,
       "p75": 0.0
     },
@@ -197,13 +197,13 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 960,
+      "n": 969,
       "p25": 1.0,
       "p75": 1.0
     },
-    "fully_matching_scripts": 974,
+    "fully_matching_scripts": 983,
     "match_pct_histogram": {
-      "1.0": 974,
+      "1.0": 983,
       "0.99-1.0": 0,
       "0.9-0.99": 0,
       "<0.9": 0
@@ -216,7 +216,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 957,
+      "n": 967,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -225,7 +225,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 957,
+      "n": 967,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -234,7 +234,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 957,
+      "n": 967,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -243,7 +243,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 957,
+      "n": 967,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -253,11 +253,11 @@
       "mean": 0.0,
       "min": 0.0,
       "max": 0.0,
-      "n": 957,
+      "n": 967,
       "p25": 0.0,
       "p75": 0.0
     },
-    "trade_count_exact_match": 957,
+    "trade_count_exact_match": 967,
     "sub_tick_excluded": {
       "scripts": 0,
       "trades": 0
