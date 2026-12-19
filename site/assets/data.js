@@ -99765,9 +99765,9 @@ window.WILD_DATA = {
           "level": "repaint",
           "fidelity": "band",
           "bars": 30698,
-          "run_sec": 11.726,
-          "ms_per_bar": 0.382,
-          "compared_at": "2026-12-12",
+          "run_sec": 19.972,
+          "ms_per_bar": 0.6506,
+          "compared_at": "2026-12-19",
           "data": {
             "symbol": "BINANCE:BTCUSDT",
             "timeframe": "30",
