@@ -16,7 +16,7 @@
     {
       "symbol": "NASDAQ:AAPL",
       "timeframe": "30",
-      "scripts": 265
+      "scripts": 285
     },
     {
       "symbol": "BINANCE:BTCUSDT",
@@ -154,8 +154,8 @@
       "compared": 1327
     },
     "band_scripts": [],
-    "bars_compared": 386998399,
-    "bars_exact": 386998399,
+    "bars_compared": 389760723,
+    "bars_exact": 389760723,
     "bars_exact_rate": 1.0,
     "max_rel": 0.0,
     "ulp_limit": 64
@@ -173,13 +173,13 @@
   "compile_rate": 1.0,
   "run_rate": 1.0,
   "indicators": {
-    "n_with_plots_compared": 1249,
+    "n_with_plots_compared": 1259,
     "plot_match_pct": {
       "median": 1.0,
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 1249,
+      "n": 1259,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -188,7 +188,7 @@
       "mean": 0.0,
       "min": 0.0,
       "max": 0.0,
-      "n": 1233,
+      "n": 1243,
       "p25": 0.0,
       "p75": 0.0
     },
@@ -197,13 +197,13 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 1233,
+      "n": 1243,
       "p25": 1.0,
       "p75": 1.0
     },
-    "fully_matching_scripts": 1249,
+    "fully_matching_scripts": 1259,
     "match_pct_histogram": {
-      "1.0": 1249,
+      "1.0": 1259,
       "0.99-1.0": 0,
       "0.9-0.99": 0,
       "<0.9": 0
@@ -216,7 +216,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 1232,
+      "n": 1242,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -225,7 +225,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 1232,
+      "n": 1242,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -234,7 +234,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 1232,
+      "n": 1242,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -243,7 +243,7 @@
       "mean": 1.0,
       "min": 1.0,
       "max": 1.0,
-      "n": 1232,
+      "n": 1242,
       "p25": 1.0,
       "p75": 1.0
     },
@@ -253,11 +253,11 @@
       "mean": 0.0,
       "min": 0.0,
       "max": 0.0,
-      "n": 1232,
+      "n": 1242,
       "p25": 0.0,
       "p75": 0.0
     },
-    "trade_count_exact_match": 1232,
+    "trade_count_exact_match": 1242,
     "sub_tick_excluded": {
       "scripts": 0,
       "trades": 0
