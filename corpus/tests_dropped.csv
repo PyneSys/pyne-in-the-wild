@@ -17,3 +17,5 @@ PUB;mR2vfyGjUvIZ1uT6uiAC33hOFzqsZG1B,NASDAQ:AAPL,30,"No trades for either Tradin
 PUB;089c889b52694b16a26cdc5f4624b038,NASDAQ:AAPL,30,"No trades for either TradingView or PyneCore on NASDAQ:AAPL@30 (likely needs another symbol, timeframe, or date range)",2027-01-01
 PUB;0279619ca1224ebba48b4fb863b190ad,NASDAQ:AAPL,30,"No trades for either TradingView or PyneCore on NASDAQ:AAPL@30 (likely needs another symbol, timeframe, or date range)",2027-01-01
 PUB;42b9e30300f840c7af2787b46c8617cd,NASDAQ:AAPL,30,"No trades for either TradingView or PyneCore on NASDAQ:AAPL@30 (likely needs another symbol, timeframe, or date range)",2027-01-01
+PUB;3f3d9ba4bd5644f9a3f3d0d68326e736,NASDAQ:AAPL,30,"No trades for either TradingView or PyneCore on NASDAQ:AAPL@30 (likely needs another symbol, timeframe, or date range)",2027-01-01
+PUB;3KZoMPYziyb4zHtK43htj9OetbgOzDRP,NASDAQ:AAPL,30,"TradingView runtime error RE10004: Error on bar 15000: The 'highest' function references too many historical candles (15001), the limit is 15000.",2027-01-01
