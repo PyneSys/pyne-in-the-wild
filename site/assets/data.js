@@ -11,7 +11,7 @@ window.WILD_DATA = {
       "verified": 1412,
       "divergent": 0,
       "held_out": 73,
-      "share": "61.4%",
+      "share": "61.0%",
       "symbols": [
         {
           "symbol": "BINANCE:BTCUSDT",
@@ -51,7 +51,7 @@ window.WILD_DATA = {
       "verified": 799,
       "divergent": 0,
       "held_out": 12,
-      "share": "33.6%",
+      "share": "33.3%",
       "symbols": [
         {
           "symbol": "CAPITALCOM:EURUSD",
@@ -62,16 +62,16 @@ window.WILD_DATA = {
     {
       "key": "stocks",
       "label": "Stocks & ETFs",
-      "tests": 118,
-      "scripts": 118,
-      "verified": 116,
+      "tests": 137,
+      "scripts": 137,
+      "verified": 134,
       "divergent": 0,
-      "held_out": 2,
-      "share": "4.9%",
+      "held_out": 3,
+      "share": "5.6%",
       "symbols": [
         {
           "symbol": "NASDAQ:AAPL",
-          "tests": 111
+          "tests": 130
         },
         {
           "symbol": "AMEX:SPY",
@@ -108,7 +108,7 @@ window.WILD_DATA = {
       ]
     }
   ],
-  "tests_total": 2417,
+  "tests_total": 2436,
   "changed_input_scripts": 38,
   "verification_threshold": 0.99,
   "tolerances": {
@@ -126,8 +126,8 @@ window.WILD_DATA = {
       "compared": 1327
     },
     "band_scripts": [],
-    "bars_compared": 369358561,
-    "bars_exact": 369358561,
+    "bars_compared": 371548832,
+    "bars_exact": 371548832,
     "bars_exact_rate": 1.0,
     "max_rel": 0.0,
     "ulp_limit": 64
@@ -145,17 +145,17 @@ window.WILD_DATA = {
     "run_rate": 1.0,
     "run_success_rate": 1.0,
     "measurable_scripts": 1502,
-    "tv_comparable": 3307,
-    "tv_fidelity_verified": 3307,
+    "tv_comparable": 3333,
+    "tv_fidelity_verified": 3333,
     "tv_fidelity_rate": 1.0,
-    "plot_outputs": 2152,
-    "trade_outputs": 1155,
-    "average_match_rate": 0.9999976613244633,
-    "average_match_count": 3307,
-    "trades_compared": 986802,
+    "plot_outputs": 2169,
+    "trade_outputs": 1164,
+    "average_match_rate": 0.9999976795679568,
+    "average_match_count": 3333,
+    "trades_compared": 992206,
     "sub_tick_excluded_trades": 0,
     "sub_tick_excluded_scripts": 0,
-    "bars_run": 68625206,
+    "bars_run": 69058159,
     "verified": 1436,
     "divergent": 0,
     "repaint": 64,
@@ -180,7 +180,7 @@ window.WILD_DATA = {
     "trade_timing_verified": 709,
     "verified": 709,
     "verified_no_trades": 0,
-    "trades_compared": 935304,
+    "trades_compared": 940708,
     "entry_match_median": 1.0,
     "entry_match_mean": 1.0,
     "exit_match_median": 1.0,
@@ -7699,6 +7699,37 @@ window.WILD_DATA = {
             "max_abs": 0.0,
             "max_rel": 0.0
           }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 2.252,
+          "ms_per_bar": 0.0988,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 8,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 181888,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
         }
       ]
     },
@@ -7769,6 +7800,37 @@ window.WILD_DATA = {
             "worst_col": "",
             "pearson_min": 1.0,
             "bars_numeric": 24342,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 1.297,
+          "ms_per_bar": 0.0569,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 1,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 22752,
             "num_match_pct": 1.0,
             "na_struct_mismatch": 0,
             "exact_pct": 1.0,
@@ -7851,6 +7913,37 @@ window.WILD_DATA = {
             "max_abs": 0.0,
             "max_rel": 0.0
           }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 1.338,
+          "ms_per_bar": 0.0587,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 2,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 45570,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
         }
       ]
     },
@@ -7921,6 +8014,37 @@ window.WILD_DATA = {
             "worst_col": "",
             "pearson_min": 1.0,
             "bars_numeric": 48703,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 1.333,
+          "ms_per_bar": 0.0585,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 2,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 45523,
             "num_match_pct": 1.0,
             "na_struct_mismatch": 0,
             "exact_pct": 1.0,
@@ -8037,6 +8161,54 @@ window.WILD_DATA = {
             "max_rel": 0.0
           },
           "lookahead_checked": true
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 5.321,
+          "ms_per_bar": 0.2335,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787,
+            "security": [
+              {
+                "symbol": "NASDAQ:AAPL",
+                "timeframe": "D",
+                "from": "1980-12-12T14:30:00+00:00",
+                "to": "2026-12-31T14:30:00+00:00",
+                "bars": 11600
+              },
+              {
+                "symbol": "INTOTHEBLOCK:BTC_HASHRATE",
+                "timeframe": "D",
+                "from": "2009-01-03T00:00:00+00:00",
+                "to": "2025-08-14T00:00:00+00:00",
+                "bars": 6068
+              }
+            ]
+          },
+          "plot": {
+            "cols": 12,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 227860,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "lookahead_checked": true
         }
       ]
     },
@@ -8107,6 +8279,37 @@ window.WILD_DATA = {
             "worst_col": "",
             "pearson_min": 1.0,
             "bars_numeric": 97520,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 12.217,
+          "ms_per_bar": 0.5361,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 33,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 91144,
             "num_match_pct": 1.0,
             "na_struct_mismatch": 0,
             "exact_pct": 1.0,
@@ -8235,6 +8438,74 @@ window.WILD_DATA = {
             "max_abs": 0.0,
             "max_rel": 0.0
           }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 8.753,
+          "ms_per_bar": 0.3841,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787,
+            "security": [
+              {
+                "symbol": "BATS:AAPL",
+                "timeframe": "5",
+                "from": "2021-11-12T17:05:00+00:00",
+                "to": "2026-12-31T20:25:00+00:00",
+                "bars": 99994
+              },
+              {
+                "symbol": "BATS:AAPL",
+                "timeframe": "15",
+                "from": "2020-11-02T14:30:00+00:00",
+                "to": "2026-12-31T20:15:00+00:00",
+                "bars": 40095
+              },
+              {
+                "symbol": "BATS:AAPL",
+                "timeframe": "1D",
+                "from": "1980-12-12T14:30:00+00:00",
+                "to": "2026-12-31T14:30:00+00:00",
+                "bars": 11600
+              },
+              {
+                "symbol": "NASDAQ:AAPL",
+                "timeframe": "60",
+                "from": "2021-01-04T14:30:00+00:00",
+                "to": "2026-12-31T20:00:00+00:00",
+                "bars": 19505
+              },
+              {
+                "symbol": "NASDAQ:AAPL",
+                "timeframe": "240",
+                "from": "2021-01-04T14:30:00+00:00",
+                "to": "2026-12-31T20:00:00+00:00",
+                "bars": 19505
+              }
+            ]
+          },
+          "plot": {
+            "cols": 29,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 547812,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
         }
       ]
     },
@@ -8305,6 +8576,37 @@ window.WILD_DATA = {
             "worst_col": "",
             "pearson_min": 1.0,
             "bars_numeric": 48722,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 1.304,
+          "ms_per_bar": 0.0572,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 2,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 45534,
             "num_match_pct": 1.0,
             "na_struct_mismatch": 0,
             "exact_pct": 1.0,
@@ -8387,6 +8689,37 @@ window.WILD_DATA = {
             "max_abs": 0.0,
             "max_rel": 0.0
           }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 1.8,
+          "ms_per_bar": 0.079,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 11,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 159555,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          }
         }
       ]
     },
@@ -8436,6 +8769,24 @@ window.WILD_DATA = {
             "from": "2025-01-01T22:00:00+00:00",
             "to": "2026-12-16T20:00:00+00:00",
             "bars": 24381
+          }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "runs",
+          "bars": 22787,
+          "run_sec": 1.51,
+          "ms_per_bar": 0.0663,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
           }
         }
       ]
@@ -57365,6 +57716,48 @@ window.WILD_DATA = {
             "pc_net_profit": -66207.101562,
             "net_profit_match": true
           }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 2.614,
+          "ms_per_bar": 0.1147,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 2,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 45558,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 1989,
+            "pc": 1989,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": -61121.878906,
+            "pc_net_profit": -61121.878906,
+            "net_profit_match": true
+          }
         }
       ]
     },
@@ -57463,6 +57856,48 @@ window.WILD_DATA = {
             "pc_net_profit": 0.02396,
             "net_profit_match": true
           }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 1.977,
+          "ms_per_bar": 0.0868,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 3,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 68229,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 988,
+            "pc": 988,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": 238.770004,
+            "pc_net_profit": 238.770004,
+            "net_profit_match": true
+          }
         }
       ]
     },
@@ -57559,6 +57994,48 @@ window.WILD_DATA = {
             "extra_entries": 0,
             "tv_net_profit": -82.10453,
             "pc_net_profit": -82.10453,
+            "net_profit_match": true
+          }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 1.792,
+          "ms_per_bar": 0.0786,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 2,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 45539,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 760,
+            "pc": 760,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": 6608.496582,
+            "pc_net_profit": 6608.496582,
             "net_profit_match": true
           }
         }
@@ -57757,6 +58234,48 @@ window.WILD_DATA = {
             "pc_net_profit": 0.06767,
             "net_profit_match": true
           }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 1.949,
+          "ms_per_bar": 0.0855,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 4,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 90946,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 395,
+            "pc": 395,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": 21.610001,
+            "pc_net_profit": 21.610001,
+            "net_profit_match": true
+          }
         }
       ]
     },
@@ -57853,6 +58372,48 @@ window.WILD_DATA = {
             "extra_entries": 0,
             "tv_net_profit": 1188.863159,
             "pc_net_profit": 1188.863159,
+            "net_profit_match": true
+          }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 2.0,
+          "ms_per_bar": 0.0878,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 6,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 136261,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 180,
+            "pc": 180,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": 44616.941406,
+            "pc_net_profit": 44616.941406,
             "net_profit_match": true
           }
         }
@@ -57953,6 +58514,48 @@ window.WILD_DATA = {
             "pc_net_profit": -18710.759766,
             "net_profit_match": true
           }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 3.982,
+          "ms_per_bar": 0.1748,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 10,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 46541,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 725,
+            "pc": 725,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": 72083.78125,
+            "pc_net_profit": 72083.78125,
+            "net_profit_match": true
+          }
         }
       ]
     },
@@ -58023,6 +58626,35 @@ window.WILD_DATA = {
             "extra_entries": 0,
             "tv_net_profit": 0.00928,
             "pc_net_profit": 0.00928,
+            "net_profit_match": true
+          }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "bars": 22787,
+          "run_sec": 1.249,
+          "ms_per_bar": null,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "trades": {
+            "tv": 322,
+            "pc": 322,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": 47.330002,
+            "pc_net_profit": 47.330002,
             "net_profit_match": true
           }
         }
@@ -58121,6 +58753,48 @@ window.WILD_DATA = {
             "extra_entries": 0,
             "tv_net_profit": -4.477083,
             "pc_net_profit": -4.477083,
+            "net_profit_match": true
+          }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "bars": 22787,
+          "run_sec": 2.115,
+          "ms_per_bar": 0.0928,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 8,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 66912,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 9,
+            "pc": 9,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": 30.379999,
+            "pc_net_profit": 30.379999,
             "net_profit_match": true
           }
         }
@@ -58227,6 +58901,52 @@ window.WILD_DATA = {
             "extra_entries": 0,
             "tv_net_profit": -44.224041,
             "pc_net_profit": -44.224041,
+            "net_profit_match": true
+          }
+        },
+        {
+          "symbol": "NASDAQ:AAPL",
+          "timeframe": "30",
+          "market": "stocks",
+          "status": "ok",
+          "level": "verified",
+          "fidelity": "exact",
+          "transcendentals": [
+            "log",
+            "pow"
+          ],
+          "bars": 22787,
+          "run_sec": 5.522,
+          "ms_per_bar": 0.2423,
+          "compared_at": "2027-01-01",
+          "data": {
+            "symbol": "NASDAQ:AAPL",
+            "timeframe": "30",
+            "from": "2020-01-02T14:30:00+00:00",
+            "to": "2026-12-31T20:00:00+00:00",
+            "bars": 22787
+          },
+          "plot": {
+            "cols": 18,
+            "match_pct": 1.0,
+            "worst_col": "",
+            "pearson_min": 1.0,
+            "bars_numeric": 322647,
+            "num_match_pct": 1.0,
+            "na_struct_mismatch": 0,
+            "exact_pct": 1.0,
+            "max_abs": 0.0,
+            "max_rel": 0.0
+          },
+          "trades": {
+            "tv": 36,
+            "pc": 36,
+            "trade_match_pct": 1.0,
+            "entry_match_pct": 1.0,
+            "exit_match_pct": 1.0,
+            "extra_entries": 0,
+            "tv_net_profit": 38.625896,
+            "pc_net_profit": 38.625896,
             "net_profit_match": true
           }
         }
